@@ -1,6 +1,6 @@
 # Interface Craft
 
-An evidence-first agent skill for fixing generic, AI-generated interfaces without replacing them with another template. Formerly **fix-ai-slop**, version **2.1.0**.
+An evidence-first agent skill for fixing generic, AI-generated interfaces without replacing them with another template. Formerly **fix-ai-slop**, version **2.1.1**.
 
 Audit hierarchy, task clarity, density, tokens, interaction states and accessibility. Choose a context-specific direction, make scoped changes, and verify real rendered results. Preserve working routes, authentication, analytics, real content and established brand identity.
 
@@ -23,6 +23,14 @@ Audit mode is read-only. Fix mode requires access to code. Screenshot-only revie
 ## Contents
 
 The skill bundles an audit rubric, context-sensitive repair patterns, a design contract template, source attribution and behavioral smoke-test scenarios. Version 2.1 adds intervention sizing, wireframes before styling, meaningful alternatives for major redesigns, design memory and content-evidence safeguards. It does not install third-party skill packages.
+
+## Agent compatibility
+
+Version 2.1.1 uses standard Agent Skills frontmatter and avoids provider-specific tools, hooks and runtime dependencies. It respects host instructions and permissions, resolves bundled files relative to the installed skill, and discloses missing capabilities instead of inventing verification.
+
+Verified with `skills@1.10.1`: **79/79 CLI adapter targets** received equivalent skill content across 53 distinct project paths, with agent directories pre-created in an isolated sandbox. 78 targets were byte-identical; EVE reserialized YAML with equivalent parsed metadata and Markdown. These are installer/content checks, **not runtime certification of 79 agents**. Hosts without skill support can use the Markdown as manual task context; that is not native integration.
+
+See [compatibility evidence and reproduction](COMPATIBILITY.md) and the [bundled capability guide](skills/interface-craft/references/agent-compatibility.md).
 
 ## Validation and limits
 

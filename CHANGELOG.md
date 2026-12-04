@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.1
+- Use specification-compatible top-level fields and flat string-valued metadata for version, author and tags.
+- Respect higher-priority host instructions, approvals and tool permissions; remove assumptions about provider-specific integrations.
+- Add capability-based fallback guidance for read-only, screenshot-only and text-only agents; conversational aliases remain unregistered.
+- Clarify relative reference resolution and manual use on hosts without skill discovery.
+- Validate installation/content preservation for all 79 skills@1.10.1 CLI adapter targets in an isolated project; 78 byte-identical and EVE YAML-equivalent. This is not agent runtime certification.
+- Add a reproducible adapter matrix/checker and document skipped-directory behavior and EVE metadata normalization.
+
 ## 2.1.0
 - Distinguish local cleanup, reference-led direction and structural redesign.
 - Validate task flows and wireframes before surface styling; use meaningful alternatives only for ambiguous major redesigns.

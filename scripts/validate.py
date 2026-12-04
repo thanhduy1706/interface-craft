@@ -8,6 +8,11 @@ assert text.startswith("---\n")
 front = text.split("---", 2)[1]
 assert re.search(r"^name: interface-craft$", front, re.M)
 assert re.search(r"^description: .+", front, re.M)
+assert re.search(r"^license: MIT$", front, re.M)
+assert re.search(r"^metadata:$", front, re.M)
+assert re.search(r'^  version: "2\.1\.1"$', front, re.M)
+assert re.search(r"^  author: thanhduy1706$", front, re.M)
+assert not re.search(r"^(version|author):", front, re.M)
 assert len(text.splitlines()) < 500
 for target in set(re.findall(r"(?:references|templates)/[a-zA-Z0-9_.-]+\.md", text)):
     assert (skill / target).is_file(), target
