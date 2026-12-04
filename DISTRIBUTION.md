@@ -6,7 +6,8 @@ Release: v2.0.0
 
 ## skills.sh ecosystem
 Install through `npx skills add thanhduy1706/interface-craft --skill interface-craft`.
-Discovery and installation should be tested against the public repository. Index visibility is not guaranteed by a push.
+Verified: CLI discovery and isolated installation both succeeded; all six installed skill files match the local source. The live listing returned HTTP 200 and rendered the skill content:
+https://skills.sh/thanhduy1706/interface-craft/interface-craft
 
 ## SkillsMP
 The repository is public and uses standard SKILL.md metadata. Indexing and eligibility are controlled by SkillsMP. No indexed listing is asserted until verified.
