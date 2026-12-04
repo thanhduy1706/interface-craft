@@ -1,7 +1,7 @@
 ---
 name: interface-craft
 description: 'Use when UI feels generic or AI-made. Audit and refine.'
-version: 2.0.0
+version: 2.1.0
 author: thanhduy1706
 license: MIT
 metadata:
@@ -42,6 +42,10 @@ Do not treat Inter, purple, gradients, glass, centered heroes, or rounded cards 
 **Done when:** each finding points to actual evidence; recommendations are prioritized by task impact, not decorative novelty.
 
 ### 3. Set a compact design contract
+Read `references/deliberate-design.md` for structural redesign, reference-led styling, or missing design context. Reuse existing PRODUCT.md, DESIGN.md, tokens and component guidance; resolve contradictions against repository instructions and explicit user constraints. Do not create competing token authorities or require context documents for a small fix.
+
+Choose the smallest useful intervention: cleanup for local defects, a reference-led direction for a one-off artifact, or flow/wireframe exploration for structural redesign. Validate information order and the primary task before fonts and colors. For an ambiguous major redesign, offer two or three meaningfully different low-cost compositions, explain tradeoffs, and get a direction before a broad rewrite unless the user explicitly delegated that choice; skip variants for scoped fixes or an already approved direction.
+
 Record: audience/task; primary action; hierarchy; one distinctive device; type roles; surface/semantic tokens; density; motion budget; preserved constraints. Reuse the project's design system. If none exists, choose a restrained direction or optionally consult an available design skill such as `ui-ux-pro-max`; never require its installation.
 
 Optional 1–10 dials: variance (composition departure), density (information per view), motion (animation intensity). They are choices, not quality scores. Dense tools need grouping and scannability, not tiny text; quiet brands need not become brutalist. Limit signature treatment to one relevant feature: editorial type, meaningful imagery, useful visualization or deliberate composition.
@@ -66,6 +70,8 @@ Run applicable existing lint, type, build and tests. Inspect affected screens at
 Safely exercise primary actions and affected states. Test keyboard order, visible focus, accessible names and form errors. Check browser console and failed assets. Verify reduced motion. Use available accessibility tooling; do not claim full compliance from a screenshot or an automated scan alone.
 
 Use WCAG AA targets: ordinary text 4.5:1, large text 3:1, relevant non-text UI contrast 3:1, measured on composed surfaces. Aim for 44×44 CSS-pixel touch controls where practical; that recommendation alone is not WCAG conformance. For dense tables, preserve readable content and a usable scroll/column strategy rather than hiding essential data.
+
+Compare the result against the original finding and design contract, not against a vague instruction to look less AI-made. If defects remain, perform a targeted critique-and-repair pass and rerun affected checks. Human taste review is separate from automated correctness; stop when acceptance checks pass rather than endlessly restyling.
 
 If runtime access is blocked, separate code checks from unexecuted visual/interaction checks. A passing build is not visual proof. Fix observed regressions and rerun affected checks.
 

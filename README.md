@@ -1,6 +1,6 @@
 # Interface Craft
 
-An evidence-first agent skill for fixing generic, AI-generated interfaces without replacing them with another template. Formerly **fix-ai-slop**, version **2.0.0**.
+An evidence-first agent skill for fixing generic, AI-generated interfaces without replacing them with another template. Formerly **fix-ai-slop**, version **2.1.0**.
 
 Audit hierarchy, task clarity, density, tokens, interaction states and accessibility. Choose a context-specific direction, make scoped changes, and verify real rendered results. Preserve working routes, authentication, analytics, real content and established brand identity.
 
@@ -22,7 +22,7 @@ Audit mode is read-only. Fix mode requires access to code. Screenshot-only revie
 
 ## Contents
 
-The skill bundles an audit rubric, context-sensitive repair patterns, a design contract template, source attribution and behavioral smoke-test scenarios. It does not install the twelve packages discussed in the source article.
+The skill bundles an audit rubric, context-sensitive repair patterns, a design contract template, source attribution and behavioral smoke-test scenarios. Version 2.1 adds intervention sizing, wireframes before styling, meaningful alternatives for major redesigns, design memory and content-evidence safeguards. It does not install third-party skill packages.
 
 ## Validation and limits
 
@@ -38,4 +38,4 @@ The public GitHub repository is the source of truth. The standard layout support
 
 ## Attribution
 
-Inspired by [Tony Lee’s article](https://tonylee.im/en/blog/12-free-skills-escape-ai-slop-design/). This is an original workflow synthesis, not a mirror or endorsement of its referenced packages. Full source routing is bundled with the skill. MIT licensed.
+Inspired by [Tony Lee’s article](https://tonylee.im/en/blog/12-free-skills-escape-ai-slop-design/), with additional accessible research from Creator Economy, TrilogyAI and an archived UX Collective article. The Medium and Reddit sources requested for 2.1 could not be substantively retrieved; no advice is attributed to them. This is an original workflow synthesis, not a mirror or endorsement of referenced packages. [Source routing and access limits](skills/interface-craft/references/source-and-routing.md) are bundled with the skill. MIT licensed.

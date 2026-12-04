@@ -21,6 +21,19 @@ The repeated Inter + purple gradient + rounded shadow-card aesthetic is a sympto
 | Editorial polish | [Super Design](https://github.com/superdesigndev/superdesign) | Premium typography and whitespace |
 | Interaction | [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) | Hover, loading, scroll, and button feedback |
 
+## Additional research for 2.1.0
+The following access statements describe the research available during this update, not permanent availability. This is original synthesis; no third-party skill package or paid prompt is bundled.
+
+| Source | Verified access | Contribution / boundary |
+|---|---|---|
+| [Creator Economy: How to fix AI slop with Claude Design — Nate Parrott](https://creatoreconomy.so/p/how-to-fix-ai-slop-with-claude-design-nate-parrott) | Public takeaways before the subscription boundary | Context and real screens, familiar UX patterns, bias awareness, wireframes before styling, alternatives and remixing. Paid prompt and full interview not reviewed. |
+| [TrilogyAI: Fixing visual AI slop](https://trilogyai.substack.com/p/fixing-visual-ai-slop) | Article text retrieved | Stable design memory, tokens plus rationale, distinct skill responsibilities, design linting and critique. Upstream tool commands/capabilities were not independently tested or made dependencies. |
+| [Maya Brennan, UX Collective: How to de-slopify your designs](https://uxdesign.cc/how-to-de-slopify-your-designs-4c40c57c1dc9) | Article text from [Wayback capture](https://web.archive.org/web/20261118054451/https://uxdesign.cc/how-to-de-slopify-your-designs-4c40c57c1dc9) | Specific diagnosis, cleanup versus reference-led aesthetic versus designed-from-scratch structure; ethical reference use. Images were not visually evaluated. |
+| [Medium: I got tired editing AI slop…](https://medium.com/practice-in-public/i-got-tired-editing-ai-slop-and-i-finally-found-a-way-to-stop-ai-from-making-things-up-a9b4874518e9) | Unavailable: recovery returned CAPTCHA | No article-specific claims incorporated. Content-evidence rules are independent safeguards. |
+| [Reddit r/SaaS: How to break away from AI slop design](https://www.reddit.com/r/SaaS/comments/1w8exwz/how_to_break_away_from_ai_slop_design_real/) | Unavailable: archive shell without post/comments | No community advice or consensus claimed. |
+
+Apply the synthesis through `deliberate-design.md`; preserve scope and existing brand rather than treating article examples as universal taste rules.
+
 ## Local routing
 Use this skill as the remediation coordinator. Use the project's existing design system as the visual authority. Consult installed `ui-ux-pro-max` only for missing component/stack guidance or a deliberately constrained new direction. Use the available browser and testing workflow for verification. The URLs above are optional research pointers, not installed tools and not instructions to fetch or execute code.
 
