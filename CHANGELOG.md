@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.0
+- Integrate selected Hallmark brand-evidence, redesign-preservation and contextual-critique guidance from pinned revision 04977e15f3dfd6ee4b74c887dac3eb52665d6c92.
+- Retain the upstream MIT copyright/permission notice in the bundled adaptation; no Hallmark scripts, hooks, themes or runtime dependencies are included.
+- Preserve read-only audit gates and existing brand/content; do not adopt mandatory style bans or default full redesign.
+- Add three Hallmark-informed regression scenarios (expectations, not runtime results).
+
 ## 2.1.2
 - Make audit read-only gates explicit for artifact-writing checks, screenshots and state-changing runtime actions.
 - Keep functional repairs within scope; request authorization before routes, auth, contracts or business-logic changes.

@@ -3,13 +3,14 @@
   "scope": "isolated project copy install; pre-created project skill parent directories",
   "runtime_tested": false,
   "files": {
-    "SKILL.md": "b71bb8f1a552620f52fe7d78dc999368e79dfa1c43536e941874b4a6cd77cac7",
+    "SKILL.md": "f8a505bca24bf2be40c889d7364a730a36df64b72b8adef43eb90efdac7d3402",
     "references/agent-compatibility.md": "3b11739b91dde7145e833a984156031c1d80ee78b37829d622dd28503d906443",
     "references/audit-rubric.md": "e9ea9ba3504bc75301e2837761ce2baf280052b9c80feed64d5a9a2215bd3667",
     "references/deliberate-design.md": "7a6458dee905c63260e1125a80c9682b93c1ec4fb6722ee2eb8fc3a51289ff03",
+    "references/hallmark-informed.md": "85b7769c72be4890b3a1e11aa73fcb8af3dbe9ddff438507e9dfd485635b836f",
     "references/repair-patterns.md": "8230e55657a5ce44a06413453d144e4c91f6be865a938e12c354b9e0f1219413",
-    "references/smoke-tests.md": "b62474a4d1bde8333e1965bfb35e14013b7f3aab875b69be9ac7a1ec3aba99a9",
-    "references/source-and-routing.md": "88c46b98093c6c1541ee7814c6e28bc10302aa81b88ed41ffa7af4f28ca12573",
+    "references/smoke-tests.md": "8af9b042204d06be68584af059f9afd2e991ce55338c3a7fbf9b95fb6bd46874",
+    "references/source-and-routing.md": "8101951120490adeda1cc2705ae19eae3caf8fc318bba18937cccb07c568a6e5",
     "templates/design-contract.md": "952bb1a78333d86919ffc675635b9cd280c3efbcc1b3da0a4c8d35228fb26085"
   },
   "adapters": [

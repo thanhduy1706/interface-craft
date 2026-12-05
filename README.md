@@ -1,6 +1,6 @@
 # Interface Craft
 
-An evidence-first agent skill for fixing generic, AI-generated interfaces without replacing them with another template. Formerly **fix-ai-slop**, version **2.1.2**.
+An evidence-first agent skill for fixing generic, AI-generated interfaces without replacing them with another template. Formerly **fix-ai-slop**, version **2.2.0**.
 
 Audit hierarchy, task clarity, density, tokens, interaction states and accessibility. Choose a context-specific direction, make scoped changes, and verify real rendered results. Preserve working routes, authentication, analytics, real content and established brand identity.
 
@@ -26,7 +26,7 @@ The skill bundles an audit rubric, context-sensitive repair patterns, a design c
 
 ## Agent compatibility
 
-Version 2.1.2 uses standard Agent Skills frontmatter and avoids provider-specific tools, hooks and runtime dependencies. It respects host instructions and permissions, resolves bundled files relative to the installed skill, and discloses missing capabilities instead of inventing verification.
+Version 2.2.0 uses standard Agent Skills frontmatter and avoids provider-specific tools, hooks and runtime dependencies. It respects host instructions and permissions, resolves bundled files relative to the installed skill, and discloses missing capabilities instead of inventing verification.
 
 Verified with `skills@1.10.1`: **79/79 CLI adapter targets** received equivalent skill content across 53 distinct project paths, with agent directories pre-created in an isolated sandbox. 78 targets were byte-identical; EVE reserialized YAML with equivalent parsed metadata and Markdown. These are installer/content checks, **not runtime certification of 79 agents**. Hosts without skill support can use the Markdown as manual task context; that is not native integration.
 
@@ -43,6 +43,10 @@ Structural validation is not a design benchmark. No claim is made that this rele
 ## Distribution
 
 The public GitHub repository is the source of truth. The standard layout supports skills CLI discovery. Directory indexing, ranking and moderation are controlled by each store; GitHub publication does not prove a store listing exists. See [distribution notes](DISTRIBUTION.md).
+
+## Hallmark integration
+
+Version 2.2 selectively adapts brand-source checks, redesign preservation inventories and contextual critique from [Nutlope/Hallmark](https://github.com/Nutlope/hallmark) at revision `04977e15f3dfd6ee4b74c887dac3eb52665d6c92`. The [bundled adaptation](skills/interface-craft/references/hallmark-informed.md) retains its MIT notice. No upstream scripts, hooks, theme catalog or runtime dependencies are included; Interface Craft keeps its scope gates and does not impose aesthetic ban lists.
 
 ## Attribution
 

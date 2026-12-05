@@ -1,9 +1,9 @@
-# Compatibility evidence — 2.1.2
+# Compatibility evidence — 2.2.0
 
 ## What passed
 - Official Agent Skills `skills-ref validate`: package format accepted.
 - Offline repository checks: metadata regression, linked files, length, size and GitHub-token pattern checks. Not a comprehensive secret scan.
-- `skills@1.10.1`: isolated local-source project copy installation to 79 adapter targets across 53 distinct paths, eight bundled files each. Agent directories were pre-created; this does not mean those agents were installed.
+- `skills@1.10.1`: isolated local-source project copy installation to 79 adapter targets across 53 distinct paths, nine bundled files each. Agent directories were pre-created; this does not mean those agents were installed.
 - 78 adapter targets byte-identical to source. EVE reserialized YAML: parsed frontmatter and trimmed Markdown body equivalent, every other file byte-identical.
 
 **Not tested:** model behavior inside each agent, native host loading/reloading, production UI improvement, accessibility conformance, or support for every AI product. The 79 targets are the pinned CLI's adapter set, not all existing AI agents. Several adapters share the same canonical directory.

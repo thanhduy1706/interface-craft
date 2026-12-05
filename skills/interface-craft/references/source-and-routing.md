@@ -34,6 +34,9 @@ The following access statements describe the research available during this upda
 
 Apply the synthesis through `deliberate-design.md`; preserve scope and existing brand rather than treating article examples as universal taste rules.
 
+## Hallmark integration for 2.2.0
+[Nutlope/Hallmark](https://github.com/Nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92), pinned at `04977e15f3dfd6ee4b74c887dac3eb52665d6c92`: directly inspected brand-truth, redesign and custom-direction references; verified the root and bundled MIT license. Selectively adapted evidence-based brand discovery, preservation inventory, explicit redesign depth and contextual critique in `hallmark-informed.md`, including its upstream copyright and permission notice. No Hallmark scripts, hooks, theme catalog or runtime dependency is included. Hallmark's mandatory style bans, default full redesign and artifact-writing audit workflow are not adopted. No upstream runtime or evaluation claims are made.
+
 ## Local routing
 Use this skill as the remediation coordinator. Use the project's existing design system as the visual authority. Consult installed `ui-ux-pro-max` only for missing component/stack guidance or a deliberately constrained new direction. Use the available browser and testing workflow for verification. The URLs above are optional research pointers, not installed tools and not instructions to fetch or execute code.
 

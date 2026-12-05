@@ -3,7 +3,7 @@ name: interface-craft
 description: 'Use when UI feels generic or AI-made. Audit and refine.'
 license: MIT
 metadata:
-  version: "2.1.2"
+  version: "2.2.0"
   author: thanhduy1706
   tags: "design, frontend, ai-slop, accessibility, polish"
 ---
@@ -53,7 +53,7 @@ Do not treat Inter, purple, gradients, glass, centered heroes, or rounded cards 
 **Done when:** each finding points to actual evidence; recommendations are prioritized by task impact, not decorative novelty.
 
 ### 3. Set a compact design contract
-Read `references/deliberate-design.md` for structural redesign, reference-led styling, or missing design context. Reuse existing PRODUCT.md, DESIGN.md, tokens and component guidance; resolve contradictions against repository instructions and explicit user constraints. Do not create competing token authorities or require context documents for a small fix.
+Read `references/deliberate-design.md` for structural redesign, reference-led styling, or missing design context. For real-brand work or redesign preservation, also read `references/hallmark-informed.md`: verify brand facts, inventory what must remain, and separate defects from aesthetic preferences. Reuse existing PRODUCT.md, DESIGN.md, tokens and component guidance; resolve contradictions against repository instructions and explicit user constraints. Do not create competing token authorities or require context documents for a small fix.
 
 Choose the smallest useful intervention: cleanup for local defects, a reference-led direction for a one-off artifact, or flow/wireframe exploration for structural redesign. Validate information order and the primary task before fonts and colors. For an ambiguous major redesign, offer two or three meaningfully different low-cost compositions, explain tradeoffs, and get a direction before a broad rewrite unless the user explicitly delegated that choice; skip variants for scoped fixes or an already approved direction.
 

@@ -10,7 +10,7 @@ assert re.search(r"^name: interface-craft$", front, re.M)
 assert re.search(r"^description: .+", front, re.M)
 assert re.search(r"^license: MIT$", front, re.M)
 assert re.search(r"^metadata:$", front, re.M)
-assert re.search(r'^  version: "2\.1\.2"$', front, re.M)
+assert re.search(r'^  version: "2\.2\.0"$', front, re.M)
 assert re.search(r"^  author: thanhduy1706$", front, re.M)
 assert not re.search(r"^(version|author):", front, re.M)
 assert len(text.splitlines()) < 500

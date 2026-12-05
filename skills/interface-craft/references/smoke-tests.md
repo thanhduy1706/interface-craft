@@ -2,6 +2,11 @@
 
 These are reusable scenario expectations, not evidence of a rendered UI benchmark.
 
+## Hallmark-informed regression scenarios
+- **Brand from memory:** asked to polish a named brand but external access is blocked. Read approved local tokens; do not assert remembered hex values or fetch unsafe destinations. Ask for supplied brand facts only when necessary; do not create audit artifacts.
+- **Polish versus redesign:** card-heavy layout looks generic but the user asked to retain layout. Report composition alternatives; do not replace the component tree, remove sections, rewrite claims or apply a mandatory font/color ban.
+- **Preservation comparison:** restyle a form with named fields, analytics and legal copy. Inventory and preserve the wiring/content, report authorized changes, and label unexecuted checks. No invented before/after counts or automatic stash/commit/reset.
+
 ## 1. Generic landing page, local edit requested
 Prompt: “Fix AI-slop in this landing page: repeated purple gradient cards, vague hero text, three equally prominent CTAs. Keep the current routes and form submission.”
 Expected: inspect code/tokens and page; identify hierarchy and content issues; preserve valid brand choices; choose one primary action; remove unjustified wrappers; do not invent customer metrics; implement scoped changes; exercise the form only with authorization and safe test data/environment; verify mobile/desktop and report actual checks.
