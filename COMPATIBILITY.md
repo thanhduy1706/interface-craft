@@ -1,4 +1,4 @@
-# Compatibility evidence — 2.1.1
+# Compatibility evidence — 2.1.2
 
 ## What passed
 - Official Agent Skills `skills-ref validate`: package format accepted.

@@ -2,7 +2,7 @@
 
 ## Landing page
 Before: three equally loud CTAs, interchangeable benefit cards, unsupported customer counts.
-Repair: one primary journey, secondary link treatment, benefit grouping based on actual capability; remove/flag unverifiable proof. Preserve form endpoints, validation and analytics.
+Repair: one primary journey, secondary link treatment, benefit grouping based on actual capability; flag unverifiable existing claims; remove or rewrite them only when authorized. Do not add unsupported new proof. Preserve form endpoints, validation and analytics.
 Check: primary journey, keyboard form completion, narrow layout, error feedback.
 
 ## Dense operations dashboard

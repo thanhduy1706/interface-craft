@@ -3,7 +3,7 @@ name: interface-craft
 description: 'Use when UI feels generic or AI-made. Audit and refine.'
 license: MIT
 metadata:
-  version: "2.1.1"
+  version: "2.1.2"
   author: thanhduy1706
   tags: "design, frontend, ai-slop, accessibility, polish"
 ---
@@ -17,7 +17,7 @@ Turn interchangeable AI-generated screens into specific, coherent, useful interf
 Use for “fix AI-slop”, “bớt mùi AI”, “giao diện quá template”, frontend polish, UI critique, hierarchy repair, and requests to make a screen less generic. Do not use for prose-only humanization, backend-only fixes, or as permission to redesign an established brand.
 
 ## Scope and modes
-- **Audit:** read-only evidence and recommendations. “Audit”, “review”, and `/audit` do not authorize edits.
+- **Audit:** read-only evidence and recommendations. “Audit”, “review”, and `/audit` do not authorize edits, artifact creation or state-changing runtime actions. Run only checks compatible with read-only permissions; builds, tests that write files, form submissions and other side effects require separate authorization. Do not capture screenshots to disk unless authorized.
 - **Fix:** scoped local implementation plus verification, when code is available.
 - **Distill:** remove redundant structure before changing aesthetics.
 - **Polish:** tighten tokens, states, typography and responsive details.
@@ -41,7 +41,7 @@ Use existing project tools where available. Missing tools do not authorize insta
 ## Workflow
 
 ### 1. Establish evidence
-Read repository instructions, component files, tokens, dependencies and existing checks. Infer framework from project files. Inspect the running interface and capture a baseline screenshot where possible; use image tools for provided images. Record audience, primary task, relevant screens, constraints, and safe test actions. Label assumptions; ask only when missing context materially changes the solution.
+Read repository instructions, component files, tokens, dependencies and existing checks. Infer framework from project files. Inspect the running interface and capture a baseline screenshot where possible; use image tools for provided images. Record audience, primary task, relevant screens, constraints, and safe test actions. Label each finding's evidence as rendered/screenshot, source-only or user-reported. Source inspection establishes code structure, not observed rendering or working behavior. Treat unobserved behavior as a hypothesis. Label assumptions; ask only when missing context materially changes the solution.
 
 **Done when:** affected files/screens and styling authority are known, with a real baseline or an explicit access limitation. Screenshot-only input supports an audit, not claims of code edits or runtime tests.
 
@@ -64,7 +64,7 @@ Optional 1–10 dials: variance (composition departure), density (information pe
 **Done when:** each choice serves the task and does not contradict brand, content or interaction constraints.
 
 ### 4. Repair in descending impact
-1. Fix primary task, navigation, semantics, blocking accessibility and misleading states.
+1. Repair primary-task presentation, navigation affordances, semantics, blocking accessibility and misleading states only within the authorized scope. If a correction requires route, authentication, data-contract or business-logic changes, report it and request authorization rather than treating it as a prerequisite for styling.
 2. Remove redundant sections/wrappers. Replace meaningless equal-weight cards with grouped rows, separators, lists or deliberate spacing.
 3. Normalize type roles, readable line lengths, spacing, radii and icon family. Reuse fonts/assets and verify Vietnamese diacritics where applicable. Label icon-only actions and hide decorative SVGs from assistive technology.
 4. Apply semantic colors with adequate contrast; do not communicate status through color alone.
@@ -76,9 +76,9 @@ Use `references/repair-patterns.md` for context-sensitive examples. Avoid broad 
 **Done when:** each changed element maps to a finding or contract decision, with no unrelated behavior changes.
 
 ### 5. Verify, compare, repair regressions
-Run applicable existing lint, type, build and tests. Inspect affected screens at a narrow mobile width (e.g. 375px), desktop (e.g. 1440px), and composition-changing breakpoints. Compare before/after at the same viewport. Check long labels, overflow, 200% zoom/reflow, sticky overlays and supported themes.
+Apply the mode and permission gates before every check; audit mode never implicitly authorizes writes or state changes. In authorized fix mode, run applicable existing lint, type, build and tests. Inspect affected screens at a narrow mobile width (e.g. 375px), desktop (e.g. 1440px), and composition-changing breakpoints. Compare before/after at the same viewport. Check long labels, overflow, 200% zoom/reflow, sticky overlays and supported themes.
 
-Safely exercise primary actions and affected states. Test keyboard order, visible focus, accessible names and form errors. Check browser console and failed assets. Verify reduced motion. Use available accessibility tooling; do not claim full compliance from a screenshot or an automated scan alone.
+Exercise primary actions and affected states only within explicit authorization and safe test data/environment; do not submit real forms or change persisted data merely to audit styling. Test keyboard order, visible focus, accessible names and form errors. Check browser console and failed assets. Verify reduced motion. Use available accessibility tooling; do not claim full compliance from a screenshot or an automated scan alone.
 
 Use WCAG AA targets: ordinary text 4.5:1, large text 3:1, relevant non-text UI contrast 3:1, measured on composed surfaces. Aim for 44×44 CSS-pixel touch controls where practical; that recommendation alone is not WCAG conformance. For dense tables, preserve readable content and a usable scroll/column strategy rather than hiding essential data.
 

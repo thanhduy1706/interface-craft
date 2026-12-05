@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.2
+- Make audit read-only gates explicit for artifact-writing checks, screenshots and state-changing runtime actions.
+- Keep functional repairs within scope; request authorization before routes, auth, contracts or business-logic changes.
+- Label rendered, source-only and user-reported evidence; do not treat code inspection as runtime proof.
+- Preserve existing unsupported claims unless removal/rewrite is authorized.
+- Add five safety and capability smoke-test scenarios (expectations, not runtime results).
+
 ## 2.1.1
 - Use specification-compatible top-level fields and flat string-valued metadata for version, author and tags.
 - Respect higher-priority host instructions, approvals and tool permissions; remove assumptions about provider-specific integrations.
