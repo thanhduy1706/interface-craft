@@ -2,6 +2,9 @@
 
 This skill is an original synthesis, not a bundle of third-party packages. References inform methods, not a compulsory aesthetic or proof of UI quality.
 
+## Claude Design
+Optional companion: `claude-design` by BadTechBandit (Hermes creative skill, v1.1.0, MIT). The surface pass and variation review are independently worded adaptations. No hosted Claude Design integration or runtime dependency.
+
 ## Main references
 - [Tony Lee — 12 Free Skills That Fix AI Slop Design](https://tonylee.im/en/blog/12-free-skills-escape-ai-slop-design/): the original starting point for deliberate design and complementary responsibilities rather than overlapping tools. Article read; linked package capabilities are not independently certified.
 - [Creator Economy / Nate Parrott](https://creatoreconomy.so/p/how-to-fix-ai-slop-with-claude-design-nate-parrott), [TrilogyAI](https://trilogyai.substack.com/p/fixing-visual-ai-slop), and [UX Collective](https://uxdesign.cc/how-to-de-slopify-your-designs-4c40c57c1dc9): context, reference-led direction and iterative critique. Only public Creator Economy takeaways were read; UX Collective text was read through a [Wayback capture](https://web.archive.org/web/20261118054451/https://uxdesign.cc/how-to-de-slopify-your-designs-4c40c57c1dc9), not its images. No paid prompts are bundled.

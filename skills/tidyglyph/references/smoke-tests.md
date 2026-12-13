@@ -1,5 +1,11 @@
 # Behavioral smoke tests
 
+- Recompose a monitoring screen with and without `claude-design`. Expect a named monitoring task, visible exceptions and no fabricated hero or dependency install. Repeat in Audit: no edits.
+
+- “Giao diện lịch trông giống Codex, không tự nhiên.” Check whether a reader can compare times and places without chasing repeated headings. No invented counts, legend or CTA. Preserve actual booking links. With text-only input and layout discretion, reject invented brand marks, item artwork or a replacement display family.
+- “Make this password reset dialog feel less generated.” Preserve the conventional form, labels and recovery path. Reject an ornamental split layout added only to pass a distinctiveness check.
+
+
 These are reusable scenario expectations, not evidence of a rendered UI benchmark.
 
 ## Hallmark-informed regression scenarios

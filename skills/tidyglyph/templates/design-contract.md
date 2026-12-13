@@ -1,10 +1,10 @@
 # Design contract
-- Audience and primary task:
+- Audience, dominant surface and task (Claude Design pass for redesigns):
 - In-scope screens/files:
-- Preserved brand/behavior/data:
+- Preserved brand/behavior/data; existing type and assets; authority for any additions:
 - Baseline evidence and limitations:
 - Primary action and reading hierarchy:
-- One distinctive device and why:
+- What belongs together for this task? Which existing convention fits? What added chrome can be omitted?
 - Reference principles and contextual anti-targets (or N/A):
 - Styling authority, installed library version and owner files:
 - Type, spacing, surfaces, semantic tokens:

@@ -17,7 +17,7 @@ Check: no brand drift; components still follow existing theme behavior.
 
 ## Editorial or portfolio
 Before: dashboard cards fragment a continuous story; animation hides text.
-Repair: deliberate reading flow, type roles, relevant imagery and one signature composition. Keep source facts intact.
+Repair: deliberate reading flow, type roles, and imagery only where it helps readers interpret the content. Keep source facts intact.
 Check: text reflow, image alternatives, focus and reduced motion.
 
 ## Screenshot-only
