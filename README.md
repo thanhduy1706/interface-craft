@@ -12,6 +12,18 @@ Installed? [Open the Cursor prompt][cursor-fix], review and send.
 
 Upgrading from Interface Craft? Install `tidyglyph`, switch saved prompts to the new name and disable the old copy after checking your edits.
 
+### Hermes Agent
+
+Install the community skill directly from GitHub with the Hermes CLI (no npm required):
+
+```bash
+hermes skills install thanhduy1706/tidyglyph/skills/tidyglyph
+```
+
+Review the scan before confirming. Start a new session and try: “Use TidyGlyph to audit this page on desktop and mobile. Report the top three issues without editing files.”
+
+### Project-local installation with npm
+
 Use Node.js, npm and a configured agent. Back up edits, then install locally from your project root.
 
 ### Cursor
