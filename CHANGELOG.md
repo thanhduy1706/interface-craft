@@ -1,6 +1,7 @@
 # Changelog
 
 ## 3.1.0 — Unreleased
+- Add Recompose mode, content-driven responsive layouts, and checks for actual reflow inside narrow desktop panels.
 - Require a rendered detail pass, content stress, interaction checks and issue-by-issue retesting. Add a review-feedback scenario and browser regression checks for the demo.
 
 ## 3.0.0 — 2026-12-13

@@ -1,6 +1,6 @@
 ---
 name: tidyglyph
-description: 'Use for UI polish, clipping, spacing and interaction bugs.'
+description: 'Use for responsive UI, redesign, polish and layout bugs.'
 license: MIT
 metadata:
   version: "3.1.0"
@@ -14,11 +14,12 @@ metadata:
 Turn interchangeable AI-generated screens into specific, coherent, useful interfaces. Diagnose before decorating; preserve behavior; prove changes in the rendered product. Formerly `fix-ai-slop`. Original synthesis inspired by Tony Lee's article, not a bundle of its twelve linked packages. See `references/source-and-routing.md` for attribution.
 
 ## When to Use
-Use for “fix AI-slop”, “giao diện quá template”, frontend polish, UI critique, hierarchy repair, and requests to make a screen less generic. Do not use for prose-only humanization, backend-only fixes, or as permission to redesign an established brand.
+Use for responsive repair, “chưa responsive”, “chưa khác biệt”, “fix AI-slop”, “giao diện quá template”, frontend polish, UI critique, hierarchy repair, and requests to make a screen less generic. Do not use for prose-only humanization, backend-only fixes, or as permission to redesign an established brand.
 
 ## Scope and modes
 - **Audit:** read-only evidence and recommendations. “Audit”, “review”, and `/audit` do not authorize edits, artifact creation or state-changing runtime actions. Run only checks compatible with read-only permissions; builds, tests that write files, form submissions and other side effects require separate authorization. Do not capture screenshots to disk unless authorized.
 - **Fix:** scoped local implementation plus verification, when code is available.
+- **Recompose:** for an authorized substantial change (including “chưa khác biệt” on an existing fix), redesign the affected screen’s composition, not its identity. Combine with responsive repair when both are requested. A narrow bug fix alone does not authorize this.
 - **Distill:** remove redundant structure before changing aesthetics.
 - **Polish:** tighten tokens, states, typography and responsive details.
 - **Bolder / quieter:** adjust one justified distinctive element, not the whole product identity.
@@ -55,6 +56,13 @@ Do not treat Inter, purple, gradients, glass, centered heroes, or rounded cards 
 ### 3. Set a compact design contract
 For repeated component inconsistencies, token drift, shared styling or responsive/state rules, read `references/design-system-standardization.md`. Locate the existing theme/token/component owner and installed library version. Map foundation → semantic → component roles using existing names; reuse variants before adding overrides. Do not copy Ant/MUI defaults or migrate frameworks. A shared-token edit requires an authorized scope and inspection of its broader consumers; keep local fixes local when needed.
 Read `references/deliberate-design.md` for structural redesign, reference-led styling, or missing design context. For real-brand work or redesign preservation, also read `references/hallmark-informed.md`: verify brand facts, inventory what must remain, and separate defects from aesthetic preferences. Reuse existing PRODUCT.md, DESIGN.md, tokens and component guidance; resolve contradictions against repository instructions and explicit user constraints. Do not create competing token authorities or require context documents for a small fix.
+
+**Responsive repair and Recompose.** When requested, use the following before choosing surface styles. Audit stays read-only. Keep the scope small in screens, not necessarily in visual impact.
+
+1. **Map available space.** Trace the shell, sidebar, panel, component and content to the first constraint that fails. Inspect minimum track widths, intrinsic media, long strings, wrapping controls and height locks. Measure usable inline space after padding, not just window width. Resize continuously between samples and revisit the first bad width. A desktop window can contain a phone-sized panel.
+2. **Design narrow, intermediate and wide layouts separately.** For each, specify what comes first, which elements stay together, where actions move and what scrolls. Let the content determine the switch. Prefer fluid tracks and wrapping; use container queries for reusable panels when supported, with a usable narrow fallback. Keep DOM, reading and keyboard order coherent. Never pass by hiding required content, scaling the canvas or clipping overflow.
+3. **Recompose when requested.** Sketch two genuinely different arrangements in words before coding; choose within delegated scope or follow the approval rule below. Name the original and replacement hierarchy. Change how the task is organized and how its primary content is presented. For example, replace equally prominent queue cards with aligned title/status/action rows on wide panels and grouped title/status above a reachable action on compact ones. Use product-specific content, not invented metrics. Preserve identity and working behavior.
+4. **Prove the difference.** Compare the same state before/after at each size, then compare narrow vs wide after. Ignore colors, shadows and radii: can you point to a changed reading path, grouping or action relationship and explain its benefit? If not, a requested redesign is unfinished. Revise the composition and retest, or name the constraint. Verify actual element relationships, visible content and reachable controls, not just zero page overflow. Report missing evidence separately.
 
 Choose the smallest useful intervention: cleanup for local defects, a reference-led direction for a one-off artifact, or flow/wireframe exploration for structural redesign. Validate information order and the primary task before fonts and colors. For an ambiguous major redesign, offer two or three meaningfully different low-cost compositions, explain tradeoffs, and get a direction before a broad rewrite unless the user explicitly delegated that choice; skip variants for scoped fixes or an already approved direction.
 

@@ -10,7 +10,9 @@
 - Type, spacing, surfaces, semantic tokens:
 - Existing token/API → role → affected consumers; justified exceptions:
 - Affected component families, variants, sizes and relevant states (or N/A):
-- Breakpoint/container composition rules and supported themes:
+- Narrow / intermediate / wide: first content, grouping, action location, scroll owner:
+- Breakpoint rules: first failing container width and repair; supported themes:
+- For Recompose: competing arrangements, selected hierarchy and why; what visibly changes without color?
 - Local versus shared edit scope; blast radius and representative usages:
 - Density and motion budget:
 - Top findings with acceptance checks:

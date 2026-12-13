@@ -42,7 +42,7 @@ with tempfile.TemporaryDirectory() as profile:
          const r=e.getBoundingClientRect(); if(!r.width)continue;
          if(r.right>bounds.right+1||r.left<bounds.left-1||e.scrollWidth>e.clientWidth+1||(getComputedStyle(e).overflowY!=='visible'&&e.scrollHeight>e.clientHeight+1))bad.push(e.tagName+' overflow');
          if(e.matches('label,button')){
-           if(r.height<44)bad.push(e.tagName+' height '+r.height);
+           if(r.width<44||r.height<44)bad.push(e.tagName+' height '+r.height);
            e.scrollIntoView({block:'center'});const t=e.getBoundingClientRect();
            if(!e.contains(document.elementFromPoint(t.x+t.width/2,t.y+t.height/2)))bad.push('covered');
          }
@@ -54,5 +54,38 @@ with tempfile.TemporaryDirectory() as profile:
      if issues:errors.append((w,i,k,issues))
     if i==0: ev('screens[0].querySelector("button").click()')
   assert not errors, errors
+  # Change panel width independently of the desktop viewport.
+  cmd('Emulation.setDeviceMetricsOverride',width=1440,height=900,deviceScaleFactor=1,mobile=False)
+  failures=[]
+  widths=sorted(set(range(240,961,20)) | {359,361,499,501,559,561})
+  for width in widths:
+   ev(f'box.style.boxSizing="content-box";box.style.width="{width}px"')
+   for i in range(3):
+    ev(f'tabs[{i}].click()')
+    problem=ev("""(() => {
+      const root=screens[index], rect=e=>e.getBoundingClientRect(), area=rect(root), w=area.width;
+      const button=rect(root.querySelector('button'));
+      for(const e of root.querySelectorAll('button,b,span,label,output,h2,p,svg')){
+        const r=rect(e); if(!r.width)continue;
+        if(r.left<area.left-1||r.right>area.right+1)return 'outside panel';
+      }
+      if(index===0){
+        const art=rect(root.querySelector('svg'));
+        if(w<500 ? art.top<button.bottom : art.left<button.right)return 'illustration placement';
+      }else if(index===1){
+        for(const row of root.querySelectorAll('.item')){
+          const title=rect(row.children[0]),status=rect(row.children[1]),action=rect(row.children[2]);
+          if(w<360 ? action.top<status.bottom || action.width<w-1 : action.left<title.right)return 'review placement';
+          if(w<560 ? status.top<title.bottom : status.left<title.right)return 'status placement';
+        }
+      }else{
+        const title=rect(root.querySelector('h2')),choice=rect(root.querySelector('label'));
+        if(w<560 ? choice.top<title.bottom : choice.left<title.right)return 'preferences grouping';
+      }
+      return 'ok';
+    })()""")
+    if problem!='ok':failures.append((width,i,problem))
+  assert not failures,(len(failures),failures[:6])
+  print('PASS:',len(widths)*3,'panel layouts including breakpoint neighbors')
   print('PASS: post-action bounds, targets, hit tests and output checks')
  finally:proc.terminate();proc.wait()
