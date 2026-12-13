@@ -1,6 +1,7 @@
 # Changelog
 
-## 2.3.0 — Unreleased
+## 2.3.0 — 2026-12-13
+- Bring installation and Cursor prompts closer to the top of the [README](README.md); see the [local onboarding comparison](docs/README-benchmark.md).
 - Translate reference-led research into keep/adapt/avoid constraints and optional contextual anti-references; prefer specific direction and bounded rendered review over prompt inflation or repeated regeneration.
 - Shorten attribution to main sources, record blocked Reddit access without claiming consensus, and remove colloquial Vietnamese AI-smell wording.
 - Add a framework-neutral standardization workflow informed by directly read Ant Design, MUI and Carbon documentation.

@@ -15,14 +15,14 @@ Use Node.js, npm and a configured agent. Back up edits, then install locally fro
 ### Cursor
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.2.0 --skill interface-craft --agent cursor --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.3.0 --skill interface-craft --agent cursor --yes --copy
 ```
 
 <details>
 <summary><strong>Claude Code</strong> — show install command</summary>
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.2.0 --skill interface-craft --agent claude-code --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.3.0 --skill interface-craft --agent claude-code --yes --copy
 ```
 
 </details>
@@ -31,7 +31,7 @@ npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.2.0 --skill interfac
 <summary><strong>Codex</strong> — show install command</summary>
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.2.0 --skill interface-craft --agent codex --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.3.0 --skill interface-craft --agent codex --yes --copy
 ```
 
 </details>
@@ -42,7 +42,7 @@ npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.2.0 --skill interfac
 Use the interactive agent selector:
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.2.0 --skill interface-craft
+npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.3.0 --skill interface-craft
 ```
 
 Without npm, copy all of [`skills/interface-craft/`](skills/interface-craft/) into your agent's configured skills directory, including references and template. Hosts without skill support can use the Markdown as manual context; this is not native integration.
@@ -142,7 +142,7 @@ Audit mode is read-only. Styling work does not authorize deployment, service res
 
 Plain Agent Skills instructions, with no provider-specific hooks or required plugins. The skill follows host permissions and describes fallbacks for missing capabilities.
 
-**v2.2.0 verification:** `skills@1.10.1` installed equivalent content for **79/79 CLI adapter targets**, across 53 distinct project paths in an isolated sandbox with parent directories pre-created. Each target received nine files; 78 targets were byte-identical, while EVE reserialized equivalent YAML. Installation from the published tag was also checked for Claude Code.
+**v2.3.0 verification:** `skills@1.10.1` installed equivalent content for **79/79 CLI adapter targets**, across 53 distinct project paths in an isolated sandbox with parent directories pre-created. Each target received ten files; 78 targets were byte-identical, while EVE reserialized equivalent YAML.
 
 These are **installer/content checks—not runtime certification of 79 agents**. See [reproduction and evidence](COMPATIBILITY.md) and the [capability guide](skills/interface-craft/references/agent-compatibility.md).
 
