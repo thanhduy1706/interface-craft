@@ -1,9 +1,9 @@
 ---
 name: tidyglyph
-description: 'Use when UI feels generic or AI-made. Audit and refine.'
+description: 'Use for UI polish, clipping, spacing and interaction bugs.'
 license: MIT
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
   author: thanhduy1706
   tags: "design, frontend, ai-slop, accessibility, polish"
 ---
@@ -90,6 +90,16 @@ Compare the result against the original finding and design contract, not against
 If runtime access is blocked, separate code checks from unexecuted visual/interaction checks. A passing build is not visual proof. Fix observed regressions and rerun affected checks.
 
 **Done when:** every claim has an actual result, and every unavailable check is named rather than silently passed.
+
+#### Detail pass — required before closing a UI fix
+
+A short findings list is a reporting limit, not a stopping rule. Revisit every changed component, its neighbors and one other use of a shared style. Follow the permission gates above; in audit mode inspect only available evidence, never inject fixtures or click through flows.
+
+1. **Look twice.** At normal size scan the entire rendered screen from header to last reachable item. Then inspect each changed region closely: shared edges, baseline of icon/text pairs, optical centering, repeated gaps, uneven row heights, wrapped units, diacritics, clipped shadows and focus rings. Compare first, middle and last rows with different content lengths: actions can drift to opposite edges without any overflow. Compare against adjacent peers and local tokens, not a universal grid. Check actual pixels as well as DOM geometry; if one is unavailable, say which.
+2. **Find the failure boundary.** Reproduce the reported size first. Check the narrowest supported width (probe 320 CSS px if unknown), a typical phone, desktop and just below/at/above each changed breakpoint. For sticky or full-height layouts include short landscape and the last item after scrolling. Resize the actual container for container queries. A screenshot crop is not reflow.
+3. **Stress the content.** In an authorized local fixture try long translated text, an unbroken identifier, large values with units and missing data. Check the row AND where its value reappears (toast, dialog, selected chip, output). Inspect child and ancestor bounds, clipping and text line boxes even when the page has no scrollbar. Verify suspicious measurements visually: visible ink overhang, deliberate overlap and intentional inner scrolling are not automatically defects. Never pass by hiding overflow, removing content or shrinking all type.
+4. **Follow the action.** In a safe test flow inspect before, during and after. Tab forward/back, verify a visible unobscured focus ring, activate by keyboard and pointer, inspect the actual hit target including its edges, close/reopen and check focus return. Exercise applicable loading, empty, disabled, error/retry and success states. Check for layout jumps, covered controls, stale output and double activation. A scripted click alone bypasses hit testing.
+5. **Close the loop.** For each defect keep a compact record: component × viewport × state → observed failure → expected behavior → retest result. Fix the owning rule, repeat the exact failing case, then rerun nearby sizes and unaffected siblings. Add a regression case when the project permits. Do a fresh final sweep without relying on the earlier findings. Report unresolved issues and blocked checks separately; never mark a screen clean while a known defect remains.
 
 ## Deliverable
 Match the user's language. For fixes: short list of changes, real test results, remaining limitations and artifact/screenshot paths. For audits: prioritized evidence → impact → correction → acceptance check; explicitly state no files changed. Keep long rationale in a project artifact only if useful. Never claim “production-ready”, “accessible”, “verified on mobile” or a numeric quality improvement without supporting work.

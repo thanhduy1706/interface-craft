@@ -1,5 +1,8 @@
 # Changelog
 
+## 3.1.0 — Unreleased
+- Require a rendered detail pass, content stress, interaction checks and issue-by-issue retesting. Add a review-feedback scenario and browser regression checks for the demo.
+
 ## 3.0.0 — 2026-12-13
 - Interface Craft is now TidyGlyph. Reinstall with `npx skills add thanhduy1706/tidyglyph --skill tidyglyph` and update saved prompts. The old skill identifier remains in v2.3.0 only for historical installs.
 - Add an interactive comparison and reproducible layout checks.

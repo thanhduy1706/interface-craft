@@ -21,4 +21,38 @@ with tempfile.TemporaryDirectory() as profile:
      print(w,i,j,*r);assert r[0]==0
      assert ev("screens[0].querySelector('button').click();!screens[0].lastElementChild.hidden" if i==0 else "screens[index].querySelector('button').click();!!screens[index].querySelector('output').textContent")
      if not i:ev("screens[0].querySelector('button').click()")
+  # Exercise the repaired examples after interaction, not just their resting state.
+  errors=[]
+  for w,h in [(320,568),(375,667),(390,844),(619,800),(620,800),(621,800),(844,390),(1440,900)]:
+   cmd('Emulation.setDeviceMetricsOverride',width=w,height=h,deviceScaleFactor=1,mobile=False)
+   for i in range(3):
+    ev(f'tabs[{i}].click();states[1].click()')
+    if i==0: ev('screens[0].querySelector("button").click()')
+    if i==1: ev('all(".item b")[0].textContent="NorthCoastSurveyRevision2026FinalProofMap"')
+    if i==2: ev('all("input")[1].checked=true')
+    for k in range(3 if i==1 else 1):
+     if i!=0:
+      ev(f'screens[index].querySelectorAll("button")[{k}].click()')
+      assert ev('screens[index].querySelector("output").textContent.includes(index===1?screens[index].querySelectorAll("b")['+str(k)+'].textContent:"New map editions")')
+     issues=ev("""(() => {
+       const root=screens[index], bounds=box.getBoundingClientRect(), bad=[];
+       const actions=[...root.querySelectorAll('.item button')];
+       if(actions.some(b=>Math.abs(b.getBoundingClientRect().left-actions[0].getBoundingClientRect().left)>1))bad.push('review alignment');
+       for(const e of root.querySelectorAll('button,b,span,label,output,h2,p')){
+         const r=e.getBoundingClientRect(); if(!r.width)continue;
+         if(r.right>bounds.right+1||r.left<bounds.left-1||e.scrollWidth>e.clientWidth+1||(getComputedStyle(e).overflowY!=='visible'&&e.scrollHeight>e.clientHeight+1))bad.push(e.tagName+' overflow');
+         if(e.matches('label,button')){
+           if(r.height<44)bad.push(e.tagName+' height '+r.height);
+           e.scrollIntoView({block:'center'});const t=e.getBoundingClientRect();
+           if(!e.contains(document.elementFromPoint(t.x+t.width/2,t.y+t.height/2)))bad.push('covered');
+         }
+       }
+       if(document.documentElement.scrollWidth>innerWidth)bad.push('page overflow');
+       return bad;
+     })()""")
+     assert issues is not None
+     if issues:errors.append((w,i,k,issues))
+    if i==0: ev('screens[0].querySelector("button").click()')
+  assert not errors, errors
+  print('PASS: post-action bounds, targets, hit tests and output checks')
  finally:proc.terminate();proc.wait()
