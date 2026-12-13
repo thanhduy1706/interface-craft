@@ -7,25 +7,25 @@ You need Node.js/npm and a coding agent with access to your frontend source. Ope
 **Cursor**
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.3.0 --skill interface-craft --agent cursor --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --agent cursor --yes --copy
 ```
 
 **Claude Code**
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.3.0 --skill interface-craft --agent claude-code --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --agent claude-code --yes --copy
 ```
 
 **Codex**
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.3.0 --skill interface-craft --agent codex --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --agent codex --yes --copy
 ```
 
 **Another agent:** use the interactive selector:
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/interface-craft@v2.3.0 --skill interface-craft
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph
 ```
 
 Do not use `--global` unless you intend to install outside this project. Installer network access is required; the skill itself has no runtime dependencies or credentials. Your agent may still need its own account/model setup.
@@ -37,8 +37,8 @@ Do not use `--global` unless you intend to install outside this project. Install
 **Any other agent, or if the button cannot open your editor:** paste the [full fix prompt](prompts/fix-ai-slop.txt) into its chat. For a shorter start:
 
 ```text
-Use interface-craft to fix the three highest-impact UI issues on the main screen.
-If interface-craft is unavailable, stop and ask me to install it.
+Use tidyglyph to fix the three highest-impact UI issues on the main screen.
+If tidyglyph is unavailable, stop and ask me to install it.
 Preserve brand, content and behavior. Make scoped local changes, then report actual checks and anything blocked.
 ```
 

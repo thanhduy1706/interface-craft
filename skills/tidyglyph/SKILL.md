@@ -1,14 +1,14 @@
 ---
-name: interface-craft
+name: tidyglyph
 description: 'Use when UI feels generic or AI-made. Audit and refine.'
 license: MIT
 metadata:
-  version: "2.3.0"
+  version: "3.0.0"
   author: thanhduy1706
   tags: "design, frontend, ai-slop, accessibility, polish"
 ---
 
-# Interface Craft
+# TidyGlyph
 
 ## Overview
 Turn interchangeable AI-generated screens into specific, coherent, useful interfaces. Diagnose before decorating; preserve behavior; prove changes in the rendered product. Formerly `fix-ai-slop`. Original synthesis inspired by Tony Lee's article, not a bundle of its twelve linked packages. See `references/source-and-routing.md` for attribution.

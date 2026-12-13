@@ -10,7 +10,7 @@ import sys
 import yaml
 
 root = Path(__file__).resolve().parents[1]
-source = root / "skills/interface-craft"
+source = root / "skills/tidyglyph"
 sandbox = Path(sys.argv[1]).resolve()
 matrix = json.loads((root / "tests/install-matrix.json").read_text())
 

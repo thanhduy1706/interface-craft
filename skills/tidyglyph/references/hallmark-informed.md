@@ -1,6 +1,6 @@
 # Hallmark-informed brand and redesign checks
 
-Selective adaptation from [Nutlope/Hallmark](https://github.com/Nutlope/hallmark) at revision `04977e15f3dfd6ee4b74c887dac3eb52665d6c92`, especially `references/brand-truth.md`, `references/redesign.md` and `references/direction.md`. These are optional refinements to Interface Craft, not the Hallmark runtime or its full workflow. The source notice is retained below.
+Selective adaptation from [Nutlope/Hallmark](https://github.com/Nutlope/hallmark) at revision `04977e15f3dfd6ee4b74c887dac3eb52665d6c92`, especially `references/brand-truth.md`, `references/redesign.md` and `references/direction.md`. These are optional refinements to TidyGlyph, not the Hallmark runtime or its full workflow. The source notice is retained below.
 
 ## Establish brand facts, not remembered colors
 
@@ -35,7 +35,7 @@ In authorized fix mode, compare the affected before/after content and wiring as 
 
 ## Attribution and license
 
-Upstream files inspected for this adaptation (paths relative to `skills/hallmark/`): `references/brand-truth.md`, `references/redesign.md`, `references/direction.md`; license verified in both repository `LICENSE` and `skills/hallmark/LICENSE` at the revision above. No upstream scripts, hooks, assets, themes or agent configuration are bundled or executed. This does not claim to have audited Hallmark's implementation or reproduced its evaluation results. Interface Craft's permission gates and context-sensitive style policy remain authoritative within this skill, subject to the host's higher-priority instructions.
+Upstream files inspected for this adaptation (paths relative to `skills/hallmark/`): `references/brand-truth.md`, `references/redesign.md`, `references/direction.md`; license verified in both repository `LICENSE` and `skills/hallmark/LICENSE` at the revision above. No upstream scripts, hooks, assets, themes or agent configuration are bundled or executed. This does not claim to have audited Hallmark's implementation or reproduced its evaluation results. TidyGlyph's permission gates and context-sensitive style policy remain authoritative within this skill, subject to the host's higher-priority instructions.
 
 MIT License
 

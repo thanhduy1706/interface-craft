@@ -2,15 +2,15 @@
 from pathlib import Path
 import re
 root = Path(__file__).resolve().parents[1]
-skill = root / "skills/interface-craft"
+skill = root / "skills/tidyglyph"
 text = (skill / "SKILL.md").read_text()
 assert text.startswith("---\n")
 front = text.split("---", 2)[1]
-assert re.search(r"^name: interface-craft$", front, re.M)
+assert re.search(r"^name: tidyglyph$", front, re.M)
 assert re.search(r"^description: .+", front, re.M)
 assert re.search(r"^license: MIT$", front, re.M)
 assert re.search(r"^metadata:$", front, re.M)
-assert re.search(r'^  version: "2\.3\.0"$', front, re.M)
+assert re.search(r'^  version: "3\.0\.0"$', front, re.M)
 assert re.search(r"^  author: thanhduy1706$", front, re.M)
 assert not re.search(r"^(version|author):", front, re.M)
 assert len(text.splitlines()) < 500

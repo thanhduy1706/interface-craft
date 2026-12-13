@@ -3,7 +3,7 @@
 ## Format and host integration
 The portable source follows the [Agent Skills specification](https://agentskills.io/specification): `name`, `description`, `license`, and string-valued `metadata`. Version and author are metadata, not custom top-level fields. No experimental tool allowlist, host-specific hooks, forks, MCP server, slash-command registration or automatic network access is required.
 
-Install the whole `interface-craft` directory, including references and templates, into the host's configured skill location. Discovery paths, reload requirements and approval rules belong to the host; do not assume one path works everywhere. The Skills CLI provides adapters for many hosts, but copying files does not prove the host has loaded or executed them. For custom Kiro agents, the host may require skill resources to be explicitly configured.
+Install the whole `tidyglyph` directory, including references and templates, into the host's configured skill location. Discovery paths, reload requirements and approval rules belong to the host; do not assume one path works everywhere. The Skills CLI provides adapters for many hosts, but copying files does not prove the host has loaded or executed them. For custom Kiro agents, the host may require skill resources to be explicitly configured.
 
 For chat-only hosts without skill discovery, supply SKILL.md as task context and attach relevant references. This is manual use, not native installation. Missing file/image/code/browser tools limit what can be verified; the skill cannot grant those capabilities.
 

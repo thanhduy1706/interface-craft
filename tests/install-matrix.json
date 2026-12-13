@@ -3,12 +3,12 @@
   "scope": "isolated project copy install; pre-created project skill parent directories",
   "runtime_tested": false,
   "files": {
-    "SKILL.md": "374b6715ad78777cfe4e2d6b80240751990813e68d2b50597381cfadf0ba8c0d",
-    "references/agent-compatibility.md": "3b11739b91dde7145e833a984156031c1d80ee78b37829d622dd28503d906443",
+    "SKILL.md": "6b16daf98b473f6ab8054848a1bbead62c66dfbb673106713349a9a3e70daf73",
+    "references/agent-compatibility.md": "6904a328ae0f83ca069b9ff371a942d3eaeb8500b66bb405792ae176ef75099f",
     "references/audit-rubric.md": "e9ea9ba3504bc75301e2837761ce2baf280052b9c80feed64d5a9a2215bd3667",
     "references/deliberate-design.md": "b1846f3fbc71b8b4a646880694e329de824036904aac74b11efe5067a6b8ab83",
     "references/design-system-standardization.md": "64ccfa2b9556b336ab72849963ae96e09bf2df41e7ee707348aeb489fcf74ef9",
-    "references/hallmark-informed.md": "85b7769c72be4890b3a1e11aa73fcb8af3dbe9ddff438507e9dfd485635b836f",
+    "references/hallmark-informed.md": "dfcaeb8aa321b55298188693605b6851286973245c181506ed0be9f15aabf644",
     "references/repair-patterns.md": "8230e55657a5ce44a06413453d144e4c91f6be865a938e12c354b9e0f1219413",
     "references/smoke-tests.md": "5f008fd1652ca9f3eddf57cd405e41315beaabe604f46ebeaf544d3bdd9f3e0e",
     "references/source-and-routing.md": "5e5d4a8f1f45c88c817b39d25f15a37807cd020cb51768219eb98464617771d4",
@@ -17,319 +17,319 @@
   "adapters": [
     {
       "agent": "aider-desk",
-      "project_path": ".aider-desk/skills/interface-craft"
+      "project_path": ".aider-desk/skills/tidyglyph"
     },
     {
       "agent": "amp",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "replit",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "universal",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "antigravity",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "antigravity-cli",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "astrbot",
-      "project_path": "data/skills/interface-craft"
+      "project_path": "data/skills/tidyglyph"
     },
     {
       "agent": "autohand-code",
-      "project_path": ".autohand/skills/interface-craft"
+      "project_path": ".autohand/skills/tidyglyph"
     },
     {
       "agent": "augment",
-      "project_path": ".augment/skills/interface-craft"
+      "project_path": ".augment/skills/tidyglyph"
     },
     {
       "agent": "bob",
-      "project_path": ".bob/skills/interface-craft"
+      "project_path": ".bob/skills/tidyglyph"
     },
     {
       "agent": "claude-code",
-      "project_path": ".claude/skills/interface-craft"
+      "project_path": ".claude/skills/tidyglyph"
     },
     {
       "agent": "openclaw",
-      "project_path": "skills/interface-craft"
+      "project_path": "skills/tidyglyph"
     },
     {
       "agent": "cline",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "codex",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "dexto",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "fx",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "kimi-code-cli",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "loaf",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "pi",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "sarvam-code",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "warp",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "zed",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "codearts-agent",
-      "project_path": ".codeartsdoer/skills/interface-craft"
+      "project_path": ".codeartsdoer/skills/tidyglyph"
     },
     {
       "agent": "codebuddy",
-      "project_path": ".codebuddy/skills/interface-craft"
+      "project_path": ".codebuddy/skills/tidyglyph"
     },
     {
       "agent": "codemaker",
-      "project_path": ".codemaker/skills/interface-craft"
+      "project_path": ".codemaker/skills/tidyglyph"
     },
     {
       "agent": "codestudio",
-      "project_path": ".codestudio/skills/interface-craft"
+      "project_path": ".codestudio/skills/tidyglyph"
     },
     {
       "agent": "command-code",
-      "project_path": ".commandcode/skills/interface-craft"
+      "project_path": ".commandcode/skills/tidyglyph"
     },
     {
       "agent": "continue",
-      "project_path": ".continue/skills/interface-craft"
+      "project_path": ".continue/skills/tidyglyph"
     },
     {
       "agent": "cortex",
-      "project_path": ".cortex/skills/interface-craft"
+      "project_path": ".cortex/skills/tidyglyph"
     },
     {
       "agent": "crush",
-      "project_path": ".crush/skills/interface-craft"
+      "project_path": ".crush/skills/tidyglyph"
     },
     {
       "agent": "cursor",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "deepagents",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "devin",
-      "project_path": ".devin/skills/interface-craft"
+      "project_path": ".devin/skills/tidyglyph"
     },
     {
       "agent": "droid",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "eve",
-      "project_path": "agent/skills/interface-craft"
+      "project_path": "agent/skills/tidyglyph"
     },
     {
       "agent": "firebender",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "forgecode",
-      "project_path": ".forge/skills/interface-craft"
+      "project_path": ".forge/skills/tidyglyph"
     },
     {
       "agent": "gemini-cli",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "github-copilot",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "goose",
-      "project_path": ".goose/skills/interface-craft"
+      "project_path": ".goose/skills/tidyglyph"
     },
     {
       "agent": "grok",
-      "project_path": ".grok/skills/interface-craft"
+      "project_path": ".grok/skills/tidyglyph"
     },
     {
       "agent": "hermes-agent",
-      "project_path": ".hermes/skills/interface-craft"
+      "project_path": ".hermes/skills/tidyglyph"
     },
     {
       "agent": "inference-sh",
-      "project_path": ".inferencesh/skills/interface-craft"
+      "project_path": ".inferencesh/skills/tidyglyph"
     },
     {
       "agent": "jazz",
-      "project_path": ".jazz/skills/interface-craft"
+      "project_path": ".jazz/skills/tidyglyph"
     },
     {
       "agent": "junie",
-      "project_path": ".junie/skills/interface-craft"
+      "project_path": ".junie/skills/tidyglyph"
     },
     {
       "agent": "iflow-cli",
-      "project_path": ".iflow/skills/interface-craft"
+      "project_path": ".iflow/skills/tidyglyph"
     },
     {
       "agent": "kilo",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "kimchi",
-      "project_path": ".kimchi/skills/interface-craft"
+      "project_path": ".kimchi/skills/tidyglyph"
     },
     {
       "agent": "kiro-cli",
-      "project_path": ".kiro/skills/interface-craft"
+      "project_path": ".kiro/skills/tidyglyph"
     },
     {
       "agent": "kode",
-      "project_path": ".kode/skills/interface-craft"
+      "project_path": ".kode/skills/tidyglyph"
     },
     {
       "agent": "lingma",
-      "project_path": ".lingma/skills/interface-craft"
+      "project_path": ".lingma/skills/tidyglyph"
     },
     {
       "agent": "mcpjam",
-      "project_path": ".mcpjam/skills/interface-craft"
+      "project_path": ".mcpjam/skills/tidyglyph"
     },
     {
       "agent": "minimax-code",
-      "project_path": ".minimax/skills/interface-craft"
+      "project_path": ".minimax/skills/tidyglyph"
     },
     {
       "agent": "mistral-vibe",
-      "project_path": ".vibe/skills/interface-craft"
+      "project_path": ".vibe/skills/tidyglyph"
     },
     {
       "agent": "moxby",
-      "project_path": ".moxby/skills/interface-craft"
+      "project_path": ".moxby/skills/tidyglyph"
     },
     {
       "agent": "mux",
-      "project_path": ".mux/skills/interface-craft"
+      "project_path": ".mux/skills/tidyglyph"
     },
     {
       "agent": "opencode",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "openhands",
-      "project_path": ".openhands/skills/interface-craft"
+      "project_path": ".openhands/skills/tidyglyph"
     },
     {
       "agent": "ona",
-      "project_path": ".ona/skills/interface-craft"
+      "project_path": ".ona/skills/tidyglyph"
     },
     {
       "agent": "posit-assistant",
-      "project_path": ".posit/assistant/skills/interface-craft"
+      "project_path": ".posit/assistant/skills/tidyglyph"
     },
     {
       "agent": "qoder",
-      "project_path": ".qoder/skills/interface-craft"
+      "project_path": ".qoder/skills/tidyglyph"
     },
     {
       "agent": "qoder-cn",
-      "project_path": ".qoder/skills/interface-craft"
+      "project_path": ".qoder/skills/tidyglyph"
     },
     {
       "agent": "qwen-code",
-      "project_path": ".qwen/skills/interface-craft"
+      "project_path": ".qwen/skills/tidyglyph"
     },
     {
       "agent": "reasonix",
-      "project_path": ".reasonix/skills/interface-craft"
+      "project_path": ".reasonix/skills/tidyglyph"
     },
     {
       "agent": "rovodev",
-      "project_path": ".rovodev/skills/interface-craft"
+      "project_path": ".rovodev/skills/tidyglyph"
     },
     {
       "agent": "roo",
-      "project_path": ".roo/skills/interface-craft"
+      "project_path": ".roo/skills/tidyglyph"
     },
     {
       "agent": "tabnine-cli",
-      "project_path": ".tabnine/agent/skills/interface-craft"
+      "project_path": ".tabnine/agent/skills/tidyglyph"
     },
     {
       "agent": "terramind",
-      "project_path": ".terramind/skills/interface-craft"
+      "project_path": ".terramind/skills/tidyglyph"
     },
     {
       "agent": "tinycloud",
-      "project_path": ".tinycloud/skills/interface-craft"
+      "project_path": ".tinycloud/skills/tidyglyph"
     },
     {
       "agent": "trae",
-      "project_path": ".trae/skills/interface-craft"
+      "project_path": ".trae/skills/tidyglyph"
     },
     {
       "agent": "trae-cn",
-      "project_path": ".trae/skills/interface-craft"
+      "project_path": ".trae/skills/tidyglyph"
     },
     {
       "agent": "windsurf",
-      "project_path": ".windsurf/skills/interface-craft"
+      "project_path": ".windsurf/skills/tidyglyph"
     },
     {
       "agent": "zcode",
-      "project_path": ".zcode/skills/interface-craft"
+      "project_path": ".zcode/skills/tidyglyph"
     },
     {
       "agent": "zencoder",
-      "project_path": ".zencoder/skills/interface-craft"
+      "project_path": ".zencoder/skills/tidyglyph"
     },
     {
       "agent": "zenflow",
-      "project_path": ".zencoder/skills/interface-craft"
+      "project_path": ".zencoder/skills/tidyglyph"
     },
     {
       "agent": "neovate",
-      "project_path": ".neovate/skills/interface-craft"
+      "project_path": ".neovate/skills/tidyglyph"
     },
     {
       "agent": "pochi",
-      "project_path": ".pochi/skills/interface-craft"
+      "project_path": ".pochi/skills/tidyglyph"
     },
     {
       "agent": "promptscript",
-      "project_path": ".agents/skills/interface-craft"
+      "project_path": ".agents/skills/tidyglyph"
     },
     {
       "agent": "adal",
-      "project_path": ".adal/skills/interface-craft"
+      "project_path": ".adal/skills/tidyglyph"
     }
   ]
 }

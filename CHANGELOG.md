@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.0 — 2026-12-13
+- Interface Craft is now TidyGlyph. Reinstall with `npx skills add thanhduy1706/tidyglyph --skill tidyglyph` and update saved prompts. The old skill identifier remains in v2.3.0 only for historical installs.
+- Add an interactive comparison and reproducible layout checks.
+
 ## 2.3.0 — 2026-12-13
 - Bring installation and Cursor prompts closer to the top of the [README](README.md); see the [local onboarding comparison](docs/README-benchmark.md).
 - Translate reference-led research into keep/adapt/avoid constraints and optional contextual anti-references; prefer specific direction and bounded rendered review over prompt inflation or repeated regeneration.

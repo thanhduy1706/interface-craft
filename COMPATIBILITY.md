@@ -1,4 +1,4 @@
-# Compatibility evidence — 2.3.0
+# Compatibility evidence — 3.0.0
 
 ## What passed
 - Offline repository checks: metadata regression, linked files, length, size and GitHub-token pattern checks. Not a comprehensive secret scan.
@@ -19,7 +19,7 @@ python -c 'import json,pathlib,sys; b=pathlib.Path(sys.argv[1]); [(b/r["project_
 Run installation with the sandbox as the current directory; replace `<repo>` with the absolute repository path:
 
 ```bash
-DISABLE_TELEMETRY=1 npx --yes skills@1.10.1 add <repo> --skill interface-craft --agent '*' --yes --copy
+DISABLE_TELEMETRY=1 npx --yes skills@1.10.1 add <repo> --skill tidyglyph --agent '*' --yes --copy
 ```
 
 Return to the repository root:
@@ -27,7 +27,7 @@ Return to the repository root:
 ```bash
 uv run --with pyyaml scripts/check-install.py <sandbox>
 python scripts/validate.py
-uv tool run --from 'git+https://github.com/agentskills/agentskills.git@83021e2be457a9b6679148719c1f6074f0ad975e#subdirectory=skills-ref' skills-ref validate skills/interface-craft
+uv tool run --from 'git+https://github.com/agentskills/agentskills.git@83021e2be457a9b6679148719c1f6074f0ad975e#subdirectory=skills-ref' skills-ref validate skills/tidyglyph
 ```
 
 The checker verifies source hashes against `tests/install-matrix.json`, all target file sets/content, and EVE's parsed metadata/body. CLI exit 0 is insufficient: it skips unavailable project directories. Do not create these directories in a real project merely to test compatibility.
@@ -39,82 +39,82 @@ Status below means content-preserving installation only. `exact` means all files
 
 | CLI adapter ID | Project skill path | Content check |
 | --- | --- | --- |
-| `aider-desk` | `.aider-desk/skills/interface-craft` | exact |
-| `amp` | `.agents/skills/interface-craft` | exact |
-| `replit` | `.agents/skills/interface-craft` | exact |
-| `universal` | `.agents/skills/interface-craft` | exact |
-| `antigravity` | `.agents/skills/interface-craft` | exact |
-| `antigravity-cli` | `.agents/skills/interface-craft` | exact |
-| `astrbot` | `data/skills/interface-craft` | exact |
-| `autohand-code` | `.autohand/skills/interface-craft` | exact |
-| `augment` | `.augment/skills/interface-craft` | exact |
-| `bob` | `.bob/skills/interface-craft` | exact |
-| `claude-code` | `.claude/skills/interface-craft` | exact |
-| `openclaw` | `skills/interface-craft` | exact |
-| `cline` | `.agents/skills/interface-craft` | exact |
-| `codex` | `.agents/skills/interface-craft` | exact |
-| `dexto` | `.agents/skills/interface-craft` | exact |
-| `fx` | `.agents/skills/interface-craft` | exact |
-| `kimi-code-cli` | `.agents/skills/interface-craft` | exact |
-| `loaf` | `.agents/skills/interface-craft` | exact |
-| `pi` | `.agents/skills/interface-craft` | exact |
-| `sarvam-code` | `.agents/skills/interface-craft` | exact |
-| `warp` | `.agents/skills/interface-craft` | exact |
-| `zed` | `.agents/skills/interface-craft` | exact |
-| `codearts-agent` | `.codeartsdoer/skills/interface-craft` | exact |
-| `codebuddy` | `.codebuddy/skills/interface-craft` | exact |
-| `codemaker` | `.codemaker/skills/interface-craft` | exact |
-| `codestudio` | `.codestudio/skills/interface-craft` | exact |
-| `command-code` | `.commandcode/skills/interface-craft` | exact |
-| `continue` | `.continue/skills/interface-craft` | exact |
-| `cortex` | `.cortex/skills/interface-craft` | exact |
-| `crush` | `.crush/skills/interface-craft` | exact |
-| `cursor` | `.agents/skills/interface-craft` | exact |
-| `deepagents` | `.agents/skills/interface-craft` | exact |
-| `devin` | `.devin/skills/interface-craft` | exact |
-| `droid` | `.agents/skills/interface-craft` | exact |
-| `eve` | `agent/skills/interface-craft` | YAML equivalent |
-| `firebender` | `.agents/skills/interface-craft` | exact |
-| `forgecode` | `.forge/skills/interface-craft` | exact |
-| `gemini-cli` | `.agents/skills/interface-craft` | exact |
-| `github-copilot` | `.agents/skills/interface-craft` | exact |
-| `goose` | `.goose/skills/interface-craft` | exact |
-| `grok` | `.grok/skills/interface-craft` | exact |
-| `hermes-agent` | `.hermes/skills/interface-craft` | exact |
-| `inference-sh` | `.inferencesh/skills/interface-craft` | exact |
-| `jazz` | `.jazz/skills/interface-craft` | exact |
-| `junie` | `.junie/skills/interface-craft` | exact |
-| `iflow-cli` | `.iflow/skills/interface-craft` | exact |
-| `kilo` | `.agents/skills/interface-craft` | exact |
-| `kimchi` | `.kimchi/skills/interface-craft` | exact |
-| `kiro-cli` | `.kiro/skills/interface-craft` | exact |
-| `kode` | `.kode/skills/interface-craft` | exact |
-| `lingma` | `.lingma/skills/interface-craft` | exact |
-| `mcpjam` | `.mcpjam/skills/interface-craft` | exact |
-| `minimax-code` | `.minimax/skills/interface-craft` | exact |
-| `mistral-vibe` | `.vibe/skills/interface-craft` | exact |
-| `moxby` | `.moxby/skills/interface-craft` | exact |
-| `mux` | `.mux/skills/interface-craft` | exact |
-| `opencode` | `.agents/skills/interface-craft` | exact |
-| `openhands` | `.openhands/skills/interface-craft` | exact |
-| `ona` | `.ona/skills/interface-craft` | exact |
-| `posit-assistant` | `.posit/assistant/skills/interface-craft` | exact |
-| `qoder` | `.qoder/skills/interface-craft` | exact |
-| `qoder-cn` | `.qoder/skills/interface-craft` | exact |
-| `qwen-code` | `.qwen/skills/interface-craft` | exact |
-| `reasonix` | `.reasonix/skills/interface-craft` | exact |
-| `rovodev` | `.rovodev/skills/interface-craft` | exact |
-| `roo` | `.roo/skills/interface-craft` | exact |
-| `tabnine-cli` | `.tabnine/agent/skills/interface-craft` | exact |
-| `terramind` | `.terramind/skills/interface-craft` | exact |
-| `tinycloud` | `.tinycloud/skills/interface-craft` | exact |
-| `trae` | `.trae/skills/interface-craft` | exact |
-| `trae-cn` | `.trae/skills/interface-craft` | exact |
-| `windsurf` | `.windsurf/skills/interface-craft` | exact |
-| `zcode` | `.zcode/skills/interface-craft` | exact |
-| `zencoder` | `.zencoder/skills/interface-craft` | exact |
-| `zenflow` | `.zencoder/skills/interface-craft` | exact |
-| `neovate` | `.neovate/skills/interface-craft` | exact |
-| `pochi` | `.pochi/skills/interface-craft` | exact |
-| `promptscript` | `.agents/skills/interface-craft` | exact |
-| `adal` | `.adal/skills/interface-craft` | exact |
+| `aider-desk` | `.aider-desk/skills/tidyglyph` | exact |
+| `amp` | `.agents/skills/tidyglyph` | exact |
+| `replit` | `.agents/skills/tidyglyph` | exact |
+| `universal` | `.agents/skills/tidyglyph` | exact |
+| `antigravity` | `.agents/skills/tidyglyph` | exact |
+| `antigravity-cli` | `.agents/skills/tidyglyph` | exact |
+| `astrbot` | `data/skills/tidyglyph` | exact |
+| `autohand-code` | `.autohand/skills/tidyglyph` | exact |
+| `augment` | `.augment/skills/tidyglyph` | exact |
+| `bob` | `.bob/skills/tidyglyph` | exact |
+| `claude-code` | `.claude/skills/tidyglyph` | exact |
+| `openclaw` | `skills/tidyglyph` | exact |
+| `cline` | `.agents/skills/tidyglyph` | exact |
+| `codex` | `.agents/skills/tidyglyph` | exact |
+| `dexto` | `.agents/skills/tidyglyph` | exact |
+| `fx` | `.agents/skills/tidyglyph` | exact |
+| `kimi-code-cli` | `.agents/skills/tidyglyph` | exact |
+| `loaf` | `.agents/skills/tidyglyph` | exact |
+| `pi` | `.agents/skills/tidyglyph` | exact |
+| `sarvam-code` | `.agents/skills/tidyglyph` | exact |
+| `warp` | `.agents/skills/tidyglyph` | exact |
+| `zed` | `.agents/skills/tidyglyph` | exact |
+| `codearts-agent` | `.codeartsdoer/skills/tidyglyph` | exact |
+| `codebuddy` | `.codebuddy/skills/tidyglyph` | exact |
+| `codemaker` | `.codemaker/skills/tidyglyph` | exact |
+| `codestudio` | `.codestudio/skills/tidyglyph` | exact |
+| `command-code` | `.commandcode/skills/tidyglyph` | exact |
+| `continue` | `.continue/skills/tidyglyph` | exact |
+| `cortex` | `.cortex/skills/tidyglyph` | exact |
+| `crush` | `.crush/skills/tidyglyph` | exact |
+| `cursor` | `.agents/skills/tidyglyph` | exact |
+| `deepagents` | `.agents/skills/tidyglyph` | exact |
+| `devin` | `.devin/skills/tidyglyph` | exact |
+| `droid` | `.agents/skills/tidyglyph` | exact |
+| `eve` | `agent/skills/tidyglyph` | YAML equivalent |
+| `firebender` | `.agents/skills/tidyglyph` | exact |
+| `forgecode` | `.forge/skills/tidyglyph` | exact |
+| `gemini-cli` | `.agents/skills/tidyglyph` | exact |
+| `github-copilot` | `.agents/skills/tidyglyph` | exact |
+| `goose` | `.goose/skills/tidyglyph` | exact |
+| `grok` | `.grok/skills/tidyglyph` | exact |
+| `hermes-agent` | `.hermes/skills/tidyglyph` | exact |
+| `inference-sh` | `.inferencesh/skills/tidyglyph` | exact |
+| `jazz` | `.jazz/skills/tidyglyph` | exact |
+| `junie` | `.junie/skills/tidyglyph` | exact |
+| `iflow-cli` | `.iflow/skills/tidyglyph` | exact |
+| `kilo` | `.agents/skills/tidyglyph` | exact |
+| `kimchi` | `.kimchi/skills/tidyglyph` | exact |
+| `kiro-cli` | `.kiro/skills/tidyglyph` | exact |
+| `kode` | `.kode/skills/tidyglyph` | exact |
+| `lingma` | `.lingma/skills/tidyglyph` | exact |
+| `mcpjam` | `.mcpjam/skills/tidyglyph` | exact |
+| `minimax-code` | `.minimax/skills/tidyglyph` | exact |
+| `mistral-vibe` | `.vibe/skills/tidyglyph` | exact |
+| `moxby` | `.moxby/skills/tidyglyph` | exact |
+| `mux` | `.mux/skills/tidyglyph` | exact |
+| `opencode` | `.agents/skills/tidyglyph` | exact |
+| `openhands` | `.openhands/skills/tidyglyph` | exact |
+| `ona` | `.ona/skills/tidyglyph` | exact |
+| `posit-assistant` | `.posit/assistant/skills/tidyglyph` | exact |
+| `qoder` | `.qoder/skills/tidyglyph` | exact |
+| `qoder-cn` | `.qoder/skills/tidyglyph` | exact |
+| `qwen-code` | `.qwen/skills/tidyglyph` | exact |
+| `reasonix` | `.reasonix/skills/tidyglyph` | exact |
+| `rovodev` | `.rovodev/skills/tidyglyph` | exact |
+| `roo` | `.roo/skills/tidyglyph` | exact |
+| `tabnine-cli` | `.tabnine/agent/skills/tidyglyph` | exact |
+| `terramind` | `.terramind/skills/tidyglyph` | exact |
+| `tinycloud` | `.tinycloud/skills/tidyglyph` | exact |
+| `trae` | `.trae/skills/tidyglyph` | exact |
+| `trae-cn` | `.trae/skills/tidyglyph` | exact |
+| `windsurf` | `.windsurf/skills/tidyglyph` | exact |
+| `zcode` | `.zcode/skills/tidyglyph` | exact |
+| `zencoder` | `.zencoder/skills/tidyglyph` | exact |
+| `zenflow` | `.zencoder/skills/tidyglyph` | exact |
+| `neovate` | `.neovate/skills/tidyglyph` | exact |
+| `pochi` | `.pochi/skills/tidyglyph` | exact |
+| `promptscript` | `.agents/skills/tidyglyph` | exact |
+| `adal` | `.adal/skills/tidyglyph` | exact |
