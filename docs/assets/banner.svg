@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-labelledby="title desc">
   <title id="title">Interface Craft</title>
-  <desc id="desc">Less template. More intent. Diagnose, repair, verify. An original documentation banner, not a UI result.</desc>
-  <rect width="1200" height="280" rx="16" fill="#172326"/>
-  <path d="M48 52h34M48 52v34M1152 228h-34M1152 228v-34" fill="none" stroke="#ff997e" stroke-width="4"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="88" y="72" fill="#ffb09c" font-size="14" letter-spacing="4">EVIDENCE-FIRST UI REPAIR</text>
-    <text x="82" y="164" fill="#f6f4ec" font-size="82" font-weight="700" letter-spacing="-4">Interface Craft<tspan fill="#ff997e">.</tspan></text>
-    <text x="88" y="216" fill="#c2cdca" font-size="24">Less template. More intent.</text>
-    <path d="M855 92h245M855 143h245M855 194h245" stroke="#47585a"/>
-    <g fill="#e5e9e3" font-size="19"><text x="870" y="80">01 / Diagnose</text><text x="870" y="131">02 / Repair</text><text x="870" y="182">03 / Verify</text></g>
+  <desc id="desc">Diagnose, repair, verify.</desc>
+  <rect width="1200" height="168" rx="16" fill="#172326"/>
+  <path d="M34 30h34M34 30v34M1166 138h-34M1166 138v-34M435 84h72l-16-16m16 16-16 16M814 84h72l-16-16m16 16-16 16" fill="none" stroke="#ff997e" stroke-width="6"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="64" fill="#f6f4ec" text-anchor="middle">
+    <text x="236" y="105">Diagnose</text>
+    <text x="660" y="105">Repair</text>
+    <text x="1020" y="105">Verify</text>
   </g>
 </svg>

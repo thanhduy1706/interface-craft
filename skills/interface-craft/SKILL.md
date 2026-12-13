@@ -3,7 +3,7 @@ name: interface-craft
 description: 'Use when UI feels generic or AI-made. Audit and refine.'
 license: MIT
 metadata:
-  version: "2.2.0"
+  version: "2.3.0"
   author: thanhduy1706
   tags: "design, frontend, ai-slop, accessibility, polish"
 ---
@@ -14,7 +14,7 @@ metadata:
 Turn interchangeable AI-generated screens into specific, coherent, useful interfaces. Diagnose before decorating; preserve behavior; prove changes in the rendered product. Formerly `fix-ai-slop`. Original synthesis inspired by Tony Lee's article, not a bundle of its twelve linked packages. See `references/source-and-routing.md` for attribution.
 
 ## When to Use
-Use for “fix AI-slop”, “bớt mùi AI”, “giao diện quá template”, frontend polish, UI critique, hierarchy repair, and requests to make a screen less generic. Do not use for prose-only humanization, backend-only fixes, or as permission to redesign an established brand.
+Use for “fix AI-slop”, “giao diện quá template”, frontend polish, UI critique, hierarchy repair, and requests to make a screen less generic. Do not use for prose-only humanization, backend-only fixes, or as permission to redesign an established brand.
 
 ## Scope and modes
 - **Audit:** read-only evidence and recommendations. “Audit”, “review”, and `/audit` do not authorize edits, artifact creation or state-changing runtime actions. Run only checks compatible with read-only permissions; builds, tests that write files, form submissions and other side effects require separate authorization. Do not capture screenshots to disk unless authorized.
@@ -53,9 +53,12 @@ Do not treat Inter, purple, gradients, glass, centered heroes, or rounded cards 
 **Done when:** each finding points to actual evidence; recommendations are prioritized by task impact, not decorative novelty.
 
 ### 3. Set a compact design contract
+For repeated component inconsistencies, token drift, shared styling or responsive/state rules, read `references/design-system-standardization.md`. Locate the existing theme/token/component owner and installed library version. Map foundation → semantic → component roles using existing names; reuse variants before adding overrides. Do not copy Ant/MUI defaults or migrate frameworks. A shared-token edit requires an authorized scope and inspection of its broader consumers; keep local fixes local when needed.
 Read `references/deliberate-design.md` for structural redesign, reference-led styling, or missing design context. For real-brand work or redesign preservation, also read `references/hallmark-informed.md`: verify brand facts, inventory what must remain, and separate defects from aesthetic preferences. Reuse existing PRODUCT.md, DESIGN.md, tokens and component guidance; resolve contradictions against repository instructions and explicit user constraints. Do not create competing token authorities or require context documents for a small fix.
 
 Choose the smallest useful intervention: cleanup for local defects, a reference-led direction for a one-off artifact, or flow/wireframe exploration for structural redesign. Validate information order and the primary task before fonts and colors. For an ambiguous major redesign, offer two or three meaningfully different low-cost compositions, explain tradeoffs, and get a direction before a broad rewrite unless the user explicitly delegated that choice; skip variants for scoped fixes or an already approved direction.
+
+For reference-led work, use a positive reference and an optional anti-reference: name what to keep, adapt and avoid, with a task-specific reason. Treat them as contextual constraints, not universal style bans or permission to copy. Skip reference gathering for a tiny fix with clear project guidance.
 
 Record: audience/task; primary action; hierarchy; one distinctive device; type roles; surface/semantic tokens; density; motion budget; preserved constraints. Reuse the project's design system. If none exists, choose a restrained direction or optionally consult an available design skill such as `ui-ux-pro-max`; never require its installation.
 
@@ -108,5 +111,6 @@ Use `references/smoke-tests.md` for behavioral scenarios. Use `templates/design-
 - [ ] High-impact findings have evidence and acceptance checks.
 - [ ] Primary action and hierarchy are clearer, not merely recolored.
 - [ ] Tokens, typography, density, icons and motion are coherent.
+- [ ] Affected component variants/states, theme boundaries and responsive rules use the correct owner; shared-change blast radius is checked or explicitly blocked.
 - [ ] Real responsive, interaction and accessibility checks reported honestly.
 - [ ] No unauthorized deployment, dependency, infrastructure or data changes.

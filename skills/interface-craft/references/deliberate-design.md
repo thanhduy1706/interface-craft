@@ -19,6 +19,11 @@ For ambiguous major work, sketch two or three compositions that differ in hierar
 
 Keep a short bias check: is the current proposal repeating a default motif without a task reason? No permanent ban list: beige, serif, gradients, cards, and Inter can all be appropriate. Do not replace purple-card slop with compulsory editorial-beige slop.
 
+## Turn references into repair constraints
+For reference-led work, use a small, relevant set rather than a moodboard dump. Extract **keep / adapt / avoid**: hierarchy, spacing rhythm, typography, density and interaction feedback, tied to this audience and task. An optional anti-reference explains a specific failure (for example equal-weight cards that hide priority); it is not a permanent ban list. Preserve an established brand even when a reference differs. Reference access does not authorize copying assets, proprietary layouts or source code.
+
+Describe the intended reading order and component roles, not just “premium”, “modern” or a celebrity brand name. Stronger reasoning level or a larger prompt is not evidence of better design. Review the actual result against the contract; revise the highest-impact mismatch instead of repeatedly appending adjectives or asking for a complete regeneration. Keep the review bounded and report unobserved rendering honestly.
+
 ## Content evidence
 Separate supplied/observed facts, derived values, assumptions, and proposals. Trace product claims, quotations, statistics, prices, testimonials, status and freshness to actual user content or verified data. Preserve qualifiers. For new proposed content without evidence, omit the claim, ask for evidence, or clearly label a placeholder in a non-production mockup; never turn a placeholder into a real assertion. For an existing user-supplied claim, flag the evidence gap and propose a correction, but do not delete or rewrite it without authorization. UI cleanup is not permission to rewrite factual content.
 

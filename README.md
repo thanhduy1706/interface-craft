@@ -1,39 +1,16 @@
 # Interface Craft
 
-![Interface Craft — evidence-first UI repair: diagnose, repair, verify.](docs/assets/banner.svg)
+![Diagnose, repair, verify.](docs/assets/banner.svg)
 
-**Fix AI-slop UI. Keep your brand, content and working product.**
+A skill for coding agents to fix generic AI-generated UI while keeping your brand, content and working interactions.
 
-A design skill for coding agents—not another theme preset. Find the friction, make a small useful patch, and verify what changed. For landing pages, dashboards and product interfaces.
+**[Install once](#install)** · [Agent prompts](#start-here)
 
-[![Fix AI slop in Cursor](https://img.shields.io/badge/Fix_AI_slop_in_Cursor-Open_prompt-172326?style=for-the-badge&labelColor=172326&color=8C3C29)][cursor-fix]
-[![Install once](https://img.shields.io/badge/Install_once-Choose_your_agent-172326?style=for-the-badge&labelColor=172326&color=526B68)](#install)
-
-[![Release](https://img.shields.io/github/v/release/thanhduy1706/interface-craft?label=release)](https://github.com/thanhduy1706/interface-craft/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-
-[Start here](#start-here) · [Install](#install) · [How it works](#how-it-works) · [Compatibility](#agent-compatibility) · [Troubleshooting](docs/QUICKSTART.md#troubleshooting)
-
-## Start here
-
-1. **Install once** in your UI project's root—choose your agent below.
-2. **Open that project** in your coding agent.
-3. **Click Fix AI slop in Cursor**, review the prompt, then send it. For other agents, paste the prompt below.
-
-> **One-click prompt, not unattended execution.** The Cursor button opens an official prompt link; browser/app hand-off and your confirmation may be required. It does not install the skill, select a local project or deploy changes. After setup, it saves copying the fix prompt. [How it works and fallback](docs/QUICKSTART.md#2-start-a-fix).
-
-**Claude Code, Codex or another agent?** Install below, then paste:
-
-```text
-Use interface-craft to fix the three highest-impact UI issues on the main screen.
-If interface-craft is unavailable, stop and ask me to install it.
-Preserve brand, content and behavior. Make scoped local changes, then report actual checks and anything blocked.
-```
-
-[Full guarded fix prompt](docs/prompts/fix-ai-slop.txt) · [Vietnamese prompt](#try-it) · [Read-only audit](#try-it)
+Installed? [Open the Cursor prompt][cursor-fix], review and send.
 
 ## Install
 
-**Requires Node.js/npm and a configured coding agent.** Run from your frontend project's root. The commands below pin the installer and skill release, skip selection prompts, and copy the complete skill into this project—not globally. Back up customized skill files before reinstalling.
+Use Node.js, npm and a configured agent. Back up edits, then install locally from your project root.
 
 ### Cursor
 
@@ -72,9 +49,31 @@ Without npm, copy all of [`skills/interface-craft/`](skills/interface-craft/) in
 
 </details>
 
+## Start here
+
+Open the project where you installed the skill. In Cursor, open the prompt below, review it and confirm before sending.
+
+[![Fix AI slop in Cursor](https://img.shields.io/badge/Fix_AI_slop_in_Cursor-Open_prompt-172326?style=for-the-badge&labelColor=172326&color=8C3C29)][cursor-fix]
+
+The link doesn't install the skill, select a project or run changes automatically. [Browser hand-off and fallback](docs/QUICKSTART.md#2-start-a-fix).
+
+**Claude Code, Codex or another agent?** Install below, then paste:
+
+```text
+Use interface-craft to fix the three highest-impact UI issues on the main screen.
+If interface-craft is unavailable, stop and ask me to install it.
+Preserve brand, content and behavior. Make scoped local changes, then report actual checks and anything blocked.
+```
+
+[Full guarded fix prompt](docs/prompts/fix-ai-slop.txt) · [Vietnamese prompt](#try-it) · [Read-only audit](#try-it)
+
 The skill itself has no runtime dependencies, credentials or executable hooks. Installer network access and your agent's model/account setup are separate. Browser/test tools belong to the project being improved.
 
 [Step-by-step help](docs/QUICKSTART.md) · [View on skills.sh](https://skills.sh/thanhduy1706/interface-craft/interface-craft) · [Release notes](CHANGELOG.md)
+
+[![Release](https://img.shields.io/github/v/release/thanhduy1706/interface-craft?label=release)](https://github.com/thanhduy1706/interface-craft/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+[Start here](#start-here) · [Install](#install) · [How it works](#how-it-works) · [Compatibility](#agent-compatibility) · [Troubleshooting](docs/QUICKSTART.md#troubleshooting)
 
 ## Try it
 
@@ -90,7 +89,7 @@ For each finding, give the evidence, user impact and acceptance check.
 </details>
 
 <details>
-<summary><strong>Tiếng Việt — sửa giao diện bớt mùi AI</strong></summary>
+<summary><strong>Tiếng Việt — hướng dẫn sử dụng</strong></summary>
 
 ```text
 Dùng interface-craft sửa ba vấn đề UI ảnh hưởng lớn nhất trên màn hình chính.

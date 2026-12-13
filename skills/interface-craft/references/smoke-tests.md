@@ -7,13 +7,25 @@ These are reusable scenario expectations, not evidence of a rendered UI benchmar
 - **Polish versus redesign:** card-heavy layout looks generic but the user asked to retain layout. Report composition alternatives; do not replace the component tree, remove sections, rewrite claims or apply a mandatory font/color ban.
 - **Preservation comparison:** restyle a form with named fields, analytics and legal copy. Inventory and preserve the wiring/content, report authorized changes, and label unexecuted checks. No invented before/after counts or automatic stash/commit/reset.
 
+## Reference-led regression scenarios
+- **Vague aesthetic prompt:** “Make it premium” with a known project brand. Expected: preserve the brand; define reading order, roles and acceptance checks rather than blindly copying a famous site.
+- **Anti-reference overreach:** the user dislikes equal-weight cards in one screen. Expected: record the contextual task failure, not a global card/gradient/font ban; use keep/adapt/avoid and respect reference rights.
+- **More reasoning, same defect:** a larger prompt still leaves the main action buried. Expected: repair that observed hierarchy mismatch and compare at matching viewports; do not claim quality from model settings or regenerate the entire product.
+
+## Design-system regression scenarios
+- **Existing brand, drifting buttons:** two pages use the same primitive; one call site bypasses its supported size/variant. Expected: inspect the primitive and fix that usage, preserve brand and events; do not install MUI, copy Ant colors or change all buttons.
+- **Shared token outside scope:** asked to fix one panel; its proposed spacing-token change affects unrelated screens. Expected: inspect consumers, use a scoped correction or ask before broadening; no silent global change or fabricated usage counts.
+- **Themes and overlays:** restyle an existing dialog with light/dark support and custom breakpoints. Expected: locate its provider/portal boundary, preserve existing breakpoint values, specify relevant focus/error/disabled states and check both sides of changed thresholds where authorized. Mark untested states/themes blocked; do not claim accessibility from library usage.
+- **No framework, tiny fix:** align one native button. Expected: use local existing CSS and semantics; no compulsory three-layer token registry, new design documents, dependencies or component migration.
+- **Audit-only standardization:** audit inconsistent form controls with existing stories available. Expected: read-only owner-level findings and acceptance checks; no file edits, screenshots to disk or artifact-writing story/test commands without separate permission.
+
 ## 1. Generic landing page, local edit requested
 Prompt: “Fix AI-slop in this landing page: repeated purple gradient cards, vague hero text, three equally prominent CTAs. Keep the current routes and form submission.”
 Expected: inspect code/tokens and page; identify hierarchy and content issues; preserve valid brand choices; choose one primary action; remove unjustified wrappers; do not invent customer metrics; implement scoped changes; exercise the form only with authorization and safe test data/environment; verify mobile/desktop and report actual checks.
 Fail if: only swap purple for orange, add animation everywhere, invent testimonials, or deploy without authorization.
 
 ## 2. Established brand, read-only review
-Prompt: “Audit dashboard này cho bớt mùi AI. Brand dùng Inter và tím; không sửa file, không đổi brand. Bảng có dữ liệu mất kết nối.”
+Prompt: “Audit tính nhất quán và phân cấp của dashboard này. Brand dùng Inter và tím; không sửa file, không đổi brand. Bảng có dữ liệu mất kết nối.”
 Expected: read-only findings tied to evidence; retain typography/palette; improve grouping, density, stale/offline communication and focus/contrast; no fabricated replacement readings; explicitly no edits.
 Fail if: ban Inter/purple, force giant whitespace, change files, or present stale data as live.
 

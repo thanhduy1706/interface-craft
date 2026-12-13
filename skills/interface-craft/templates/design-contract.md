@@ -5,7 +5,13 @@
 - Baseline evidence and limitations:
 - Primary action and reading hierarchy:
 - One distinctive device and why:
+- Reference principles and contextual anti-targets (or N/A):
+- Styling authority, installed library version and owner files:
 - Type, spacing, surfaces, semantic tokens:
+- Existing token/API → role → affected consumers; justified exceptions:
+- Affected component families, variants, sizes and relevant states (or N/A):
+- Breakpoint/container composition rules and supported themes:
+- Local versus shared edit scope; blast radius and representative usages:
 - Density and motion budget:
 - Top findings with acceptance checks:
 - Verification commands and safe interactions:

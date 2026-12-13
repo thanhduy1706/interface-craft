@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.3.0 — Unreleased
+- Translate reference-led research into keep/adapt/avoid constraints and optional contextual anti-references; prefer specific direction and bounded rendered review over prompt inflation or repeated regeneration.
+- Shorten attribution to main sources, record blocked Reddit access without claiming consensus, and remove colloquial Vietnamese AI-smell wording.
+- Add a framework-neutral standardization workflow informed by directly read Ant Design, MUI and Carbon documentation.
+- Trace theme/token/component ownership, reuse semantic roles and variants, constrain shared-change blast radius, and verify relevant states, themes and breakpoint transitions.
+- Extend the compact design contract and behavioral regression scenarios without requiring new frameworks, dependencies or design-system paperwork.
+- Preserve project brand, read-only audit gates and functional scope. Structural checks and scenario reviews are not rendered UI benchmarks or accessibility certification.
+
 ## 2.2.0
 - Integrate selected Hallmark brand-evidence, redesign-preservation and contextual-critique guidance from pinned revision 04977e15f3dfd6ee4b74c887dac3eb52665d6c92.
 - Retain the upstream MIT copyright/permission notice in the bundled adaptation; no Hallmark scripts, hooks, themes or runtime dependencies are included.
