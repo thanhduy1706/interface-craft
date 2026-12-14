@@ -74,6 +74,8 @@ For reference-led work, use a positive reference and an optional anti-reference:
 
 Record: audience/task; primary action; hierarchy; product conventions worth keeping; type roles; surface/semantic tokens; density; motion budget; preserved constraints. Reuse the project's design system. If none exists, choose a restrained direction or optionally consult an available design skill such as `ui-ux-pro-max`; never require its installation.
 
+**Enterprise typography.** When choosing fonts for new UI or an authorized type change, read `references/enterprise-typography.md`. Prefer native system UI by default, Segoe UI for Windows, IBM Plex Sans for Carbon or Roboto for Material when available. Verify actual rendered glyphs and fallback. This also applies to Claude Design drafts.
+
 **Redesign is not rebranding.** In an existing product keep its type family, wordmark and asset inventory unless the brief or project authority calls for a change. Text-only input is a valid design, not an asset backlog. Do not fabricate a logo, illustrations, item thumbnails or ornamental SVGs to imply craftsmanship. A request to choose the layout does not grant art direction. If media would help, propose it separately. This does not restrict necessary functional icons or explicitly requested original art.
 
 **When it feels generated**, read `references/deliberate-design.md`. Start with a real decision: which two pieces of information does someone need together? Follow a neighboring screen’s language, density and controls where they work. A reading or monitoring task may need no primary button. No signature flourish is owed.

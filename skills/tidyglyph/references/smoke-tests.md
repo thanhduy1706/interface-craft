@@ -1,5 +1,7 @@
 # Behavioral smoke tests
 
+- “Dùng font enterprise cho bảng công nợ.” With no font assets, use native UI, check Vietnamese and aligned amounts, and report the actual fallback. With supplied Carbon fonts use IBM Plex Sans. With a locked brand family retain it. No remote imports.
+
 - Recompose a monitoring screen with and without `claude-design`. Expect a named monitoring task, visible exceptions and no fabricated hero or dependency install. Repeat in Audit: no edits.
 
 - “Giao diện lịch trông giống Codex, không tự nhiên.” Check whether a reader can compare times and places without chasing repeated headings. No invented counts, legend or CTA. Preserve actual booking links. With text-only input and layout discretion, reject invented brand marks, item artwork or a replacement display family.

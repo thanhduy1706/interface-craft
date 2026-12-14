@@ -10,6 +10,8 @@ Installed? [Open the Cursor prompt][cursor-fix], review and send.
 
 **Claude Design:** For redesigns and prototypes, TidyGlyph pairs with the optional `claude-design` skill when available. A built-in task and composition review also works without it. No Claude account or hosted service required for this step.
 
+[Enterprise typography](skills/tidyglyph/references/enterprise-typography.md): native UI by default, with Fluent, Carbon and Material options. Existing brand fonts take precedence. No fonts bundled.
+
 ## Install
 
 Upgrading from Interface Craft? Install `tidyglyph`, switch saved prompts to the new name and disable the old copy after checking your edits.
