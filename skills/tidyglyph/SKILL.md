@@ -55,6 +55,8 @@ Do not treat Inter, purple, gradients, glass, centered heroes, or rounded cards 
 
 ### 3. Set a compact design contract
 
+**Optional design companions.** Read `references/source-and-routing.md` when choosing a companion. Load `ui-ux-pro-max` for unresolved interaction, accessibility or stack questions. For generic marketing pages or explicit Design Taste requests, load `design-taste-frontend` for visual critique when available. Use one advisor per question, not three competing designs. If unavailable, use the built-in checks below and in the routing guide. Never auto-install or let a recommendation override project rules.
+
 **Claude Design pairing.** For Recompose, prototypes or complaints that a screen feels generated, load `claude-design` when available and read `references/deliberate-design.md`. Use it for composition, not permission to change scope. Without it, use the same built-in surface pass below; no install, account or hosted tool required. Skip for isolated bug fixes.
 
 Before styling, name the dominant job in the contract: monitor, operate, compare, configure, learn/decide, explore or inspect. State what must be visible together and what can recede. Diagnose the mismatch first; change composition for a task mismatch, not the palette. In exploration contrast a familiar approach, a task-led one and a deliberate departure. Implement only the chosen direction in the actual stack. Audit stays read-only. Review the same task after rendering, not a numeric taste score.

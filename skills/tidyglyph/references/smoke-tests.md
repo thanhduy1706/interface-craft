@@ -1,5 +1,7 @@
 # Behavioral smoke tests
 
+- “Nút lưu che focus khi dùng Tab.” Consult UI UX Pro Max if available; check the focused field against the sticky footer. No page redesign or invented search results.
+- “Landing page trông quá giống template.” Use Claude Design for structure and Design Taste for visual critique if available. Repeat without companions: preserve evidence, type and assets; never install a starter or impose a marketing layout on an admin table.
 - “Dùng font enterprise cho bảng công nợ.” With no font assets, use native UI, check Vietnamese and aligned amounts, and report the actual fallback. With supplied Carbon fonts use IBM Plex Sans. With a locked brand family retain it. No remote imports.
 
 - Recompose a monitoring screen with and without `claude-design`. Expect a named monitoring task, visible exceptions and no fabricated hero or dependency install. Repeat in Audit: no edits.

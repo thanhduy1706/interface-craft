@@ -2,6 +2,12 @@
 
 This skill is an original synthesis, not a bundle of third-party packages. References inform methods, not a compulsory aesthetic or proof of UI quality.
 
+## Optional companions
+
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (`ui-ux-pro-max`): isolate one UX outcome, e.g. “focus not obscured” for a sticky footer. Use the installed guide’s local `--domain ux` search if supplied and permitted; use `--stack` only for the detected stack. Verify the match against the actual component. In a guide-only install or without a relevant match, inspect keyboard order, visible focus, touch targets and reflow directly. Do not claim a database result.
+- [Design Taste / Taste Skill](https://github.com/Leonxlnx/taste-skill) (`design-taste-frontend`): critique a public page after choosing its structure. Compare the first screen with the next section: does the opening claim connect to actual product evidence? Try removing a repeated wrapper, aligning text and media, or varying the pace where the subject changes. Keep only changes that clarify the story. If absent, run this same critique locally. Do not impose full-screen heroes, starter kits or promotional layouts on operational tools.
+- No companion can authorize installs, remote fonts, new assets, persisted search output or changes to brand tokens. Audit stays read-only. Let Claude Design address composition, not override accessibility. TidyGlyph makes the final choice: verify the original task at narrow and wide widths and discard conflicting suggestions. Report only companions actually consulted.
+
 ## Claude Design
 Optional companion: `claude-design` by BadTechBandit (Hermes creative skill, v1.1.0, MIT). The surface pass and variation review are independently worded adaptations. No hosted Claude Design integration or runtime dependency.
 

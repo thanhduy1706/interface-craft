@@ -7,6 +7,15 @@ SKILL = ROOT / 'skills/tidyglyph'
 
 
 class ResearchGuidanceTests(unittest.TestCase):
+    def test_optional_companions(self):
+        core = (SKILL / 'SKILL.md').read_text()
+        routes = (SKILL / 'references/source-and-routing.md').read_text()
+        for name in ('ui-ux-pro-max', 'design-taste-frontend', 'claude-design'):
+            self.assertIn(name, core)
+            self.assertIn(name, routes)
+        for guard in ('guide-only', 'No companion', 'Audit stays read-only'):
+            self.assertIn(guard, routes)
+
     def test_reference_pair_is_actionable_and_optional(self):
         core = (SKILL / 'SKILL.md').read_text()
         detail = (SKILL / 'references/deliberate-design.md').read_text()

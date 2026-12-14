@@ -10,6 +10,8 @@ Installed? [Open the Cursor prompt][cursor-fix], review and send.
 
 **Claude Design:** For redesigns and prototypes, TidyGlyph pairs with the optional `claude-design` skill when available. A built-in task and composition review also works without it. No Claude account or hosted service required for this step.
 
+**Optional companions:** [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) for interaction and accessibility questions; [Design Taste](https://github.com/Leonxlnx/taste-skill) (`design-taste-frontend`) for visual critique of public pages. [Routing and built-in alternatives](skills/tidyglyph/references/source-and-routing.md#optional-companions). Neither is bundled or required.
+
 [Enterprise typography](skills/tidyglyph/references/enterprise-typography.md): native UI by default, with Fluent, Carbon and Material options. Existing brand fonts take precedence. No fonts bundled.
 
 ## Install
