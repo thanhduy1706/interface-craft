@@ -3,16 +3,17 @@
   "scope": "isolated project copy install; pre-created project skill parent directories",
   "runtime_tested": false,
   "files": {
-    "SKILL.md": "6b16daf98b473f6ab8054848a1bbead62c66dfbb673106713349a9a3e70daf73",
+    "SKILL.md": "a078a9c6d850b3c13df61e97a712e34b6ffdea560b44f95122183c54f6727656",
     "references/agent-compatibility.md": "6904a328ae0f83ca069b9ff371a942d3eaeb8500b66bb405792ae176ef75099f",
     "references/audit-rubric.md": "e9ea9ba3504bc75301e2837761ce2baf280052b9c80feed64d5a9a2215bd3667",
-    "references/deliberate-design.md": "b1846f3fbc71b8b4a646880694e329de824036904aac74b11efe5067a6b8ab83",
+    "references/deliberate-design.md": "b1e50f1d0be29f48482d7b517e715b384357e7912431e0818747bbd13468b45b",
     "references/design-system-standardization.md": "64ccfa2b9556b336ab72849963ae96e09bf2df41e7ee707348aeb489fcf74ef9",
+    "references/enterprise-typography.md": "532b9080d48ce1a1e8574f1fd7387adc4a4f79e8e3911f23c80498be03ee619d",
     "references/hallmark-informed.md": "dfcaeb8aa321b55298188693605b6851286973245c181506ed0be9f15aabf644",
-    "references/repair-patterns.md": "8230e55657a5ce44a06413453d144e4c91f6be865a938e12c354b9e0f1219413",
-    "references/smoke-tests.md": "5f008fd1652ca9f3eddf57cd405e41315beaabe604f46ebeaf544d3bdd9f3e0e",
-    "references/source-and-routing.md": "5e5d4a8f1f45c88c817b39d25f15a37807cd020cb51768219eb98464617771d4",
-    "templates/design-contract.md": "f586aab9c9544f0efbeacc8c5e092c74dd1f96b0c02a0a4516507821e394a386"
+    "references/repair-patterns.md": "7dc4d62dbb5266b6dc0ce65c8570077280ca7c55ada5a5326dfa3c41063a67e2",
+    "references/smoke-tests.md": "64bdba8f89fd52bc0a92da03298ed0f84f2569f346d2c20fcd9bfba896ac5d27",
+    "references/source-and-routing.md": "5c5c3690334483ab41dfa43002944f4f47d18869974beb946c6a9f0f19a38a5f",
+    "templates/design-contract.md": "3c551faaca9f2d193b7ecd7b52bc6d04669a3d8389b6ad1c621d03f6ce8b3afb"
   },
   "adapters": [
     {

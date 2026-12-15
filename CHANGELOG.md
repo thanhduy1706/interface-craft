@@ -1,6 +1,8 @@
 # Changelog
 
-## 3.1.0 — Unreleased
+## 3.1.0 — 2026-12-15
+- Check save, edit, undo and repeat by keyboard. The preferences demo now distinguishes unsaved changes from the last confirmed selection.
+- Add enterprise typography guidance and optional Claude Design, UI UX Pro Max and Design Taste pairing. No companion is bundled or required.
 - Add Recompose mode, content-driven responsive layouts, and checks for actual reflow inside narrow desktop panels.
 - Require a rendered detail pass, content stress, interaction checks and issue-by-issue retesting. Add a review-feedback scenario and browser regression checks for the demo.
 

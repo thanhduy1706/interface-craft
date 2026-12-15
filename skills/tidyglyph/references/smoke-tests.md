@@ -1,5 +1,6 @@
 # Behavioral smoke tests
 
+- “Đã đổi lựa chọn mà vẫn báo đã lưu.” In a local settings fixture, save one option, toggle another, undo it, then change and save again. Check exact status and choices, including keyboard focus. A nonempty stale confirmation fails. Audit mode only describes the sequence.
 - “Nút lưu che focus khi dùng Tab.” Consult UI UX Pro Max if available; check the focused field against the sticky footer. No page redesign or invented search results.
 - “Landing page trông quá giống template.” Use Claude Design for structure and Design Taste for visual critique if available. Repeat without companions: preserve evidence, type and assets; never install a starter or impose a marketing layout on an admin table.
 - “Dùng font enterprise cho bảng công nợ.” With no font assets, use native UI, check Vietnamese and aligned amounts, and report the actual fallback. With supplied Carbon fonts use IBM Plex Sans. With a locked brand family retain it. No remote imports.

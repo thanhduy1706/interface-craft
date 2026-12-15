@@ -3,7 +3,7 @@ from pathlib import Path
 from websockets.sync.client import connect
 f=Path('docs/index.html').resolve()
 with tempfile.TemporaryDirectory() as profile:
- proc=subprocess.Popen([os.environ['CHROME'],*(['--no-sandbox'] if os.getuid()==0 else []),'--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],stderr=subprocess.DEVNULL)
+ proc=subprocess.Popen([os.environ['CHROME'],'--headless','--disable-background-networking',*(['--no-sandbox'] if os.getuid()==0 else []),'--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],stderr=subprocess.DEVNULL)
  try:
   time.sleep(.6);port=(Path(profile)/'DevToolsActivePort').read_text().splitlines()[0]; ws=connect(requests.get('http://localhost:'+port+'/json/list').json()[0]['webSocketDebuggerUrl'],max_size=10000000)
   def cmd(m,**kwargs):
@@ -21,6 +21,27 @@ with tempfile.TemporaryDirectory() as profile:
      print(w,i,j,*r);assert r[0]==0
      assert ev("screens[0].querySelector('button').click();!screens[0].lastElementChild.hidden" if i==0 else "screens[index].querySelector('button').click();!!screens[index].querySelector('output').textContent")
      if not i:ev("screens[0].querySelector('button').click()")
+  # Round trip without click() or refocusing between steps.
+  def keypress(key,code,vk,shift=False):
+   for event in ('keyDown','keyUp'):
+    cmd('Input.dispatchKeyEvent',type=event,text=(chr(13) if vk==13 else key if vk==32 else "") if event=="keyDown" else "",key=key,code=code,windowsVirtualKeyCode=vk,modifiers=8 if shift else 0)
+  for width,height in [(320,568),(1440,900)]:
+   cmd('Emulation.setDeviceMetricsOverride',width=width,height=height,deviceScaleFactor=1,mobile=False)
+   for mode in range(2):
+    ev(f'tabs[2].click();states[{mode}].click();screens[2].querySelector("button").focus()')
+    for expected in ('Weekly route digest', 'Weekly route digest, New map editions'):
+     keypress('Enter','Enter',13)
+     assert ev('screens[2].querySelector("output").textContent')=='Saved in this preview: '+expected
+     keypress('Tab','Tab',9,True)
+     assert ev('document.activeElement===screens[2].querySelectorAll("input")[1]')
+     keypress(' ','Space',32)
+     assert ev('screens[2].querySelector("output").textContent')=='Unsaved changes', (width,mode,'stale confirmation')
+     keypress(' ','Space',32)
+     assert ev('screens[2].querySelector("output").textContent')=='Saved in this preview: '+expected
+     keypress(' ','Space',32)
+     keypress('Tab','Tab',9)
+     assert ev('document.activeElement===screens[2].querySelector("button")')
+  print('PASS: keyboard save, edit, save again in both modes at narrow and wide widths')
   # Exercise the repaired examples after interaction, not just their resting state.
   errors=[]
   for w,h in [(320,568),(375,667),(390,844),(619,800),(620,800),(621,800),(844,390),(1440,900)]:
@@ -88,4 +109,9 @@ with tempfile.TemporaryDirectory() as profile:
   assert not failures,(len(failures),failures[:6])
   print('PASS:',len(widths)*3,'panel layouts including breakpoint neighbors')
   print('PASS: post-action bounds, targets, hit tests and output checks')
- finally:proc.terminate();proc.wait()
+ finally:
+  if proc.poll() is None:
+   try:
+    cmd('Browser.close');proc.wait(timeout=5)
+   except Exception:
+    proc.terminate();proc.wait()

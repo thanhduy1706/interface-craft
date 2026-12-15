@@ -7,25 +7,25 @@ You need Node.js/npm and a coding agent with access to your frontend source. Ope
 **Cursor**
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --agent cursor --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.1.0 --skill tidyglyph --agent cursor --yes --copy
 ```
 
 **Claude Code**
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --agent claude-code --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.1.0 --skill tidyglyph --agent claude-code --yes --copy
 ```
 
 **Codex**
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --agent codex --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.1.0 --skill tidyglyph --agent codex --yes --copy
 ```
 
 **Another agent:** use the interactive selector:
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.1.0 --skill tidyglyph
 ```
 
 Do not use `--global` unless you intend to install outside this project. Installer network access is required; the skill itself has no runtime dependencies or credentials. Your agent may still need its own account/model setup.

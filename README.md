@@ -35,14 +35,14 @@ Use Node.js, npm and a configured agent. Back up edits, then install locally fro
 ### Cursor
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --agent cursor --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.1.0 --skill tidyglyph --agent cursor --yes --copy
 ```
 
 <details>
 <summary><strong>Claude Code</strong> — show install command</summary>
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --agent claude-code --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.1.0 --skill tidyglyph --agent claude-code --yes --copy
 ```
 
 </details>
@@ -51,7 +51,7 @@ npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --ag
 <summary><strong>Codex</strong> — show install command</summary>
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --agent codex --yes --copy
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.1.0 --skill tidyglyph --agent codex --yes --copy
 ```
 
 </details>
@@ -62,7 +62,7 @@ npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph --ag
 Use the interactive agent selector:
 
 ```bash
-npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.0.0 --skill tidyglyph
+npx --yes skills@1.10.1 add thanhduy1706/tidyglyph@v3.1.0 --skill tidyglyph
 ```
 
 Without npm, copy all of [`skills/tidyglyph/`](skills/tidyglyph/) into your agent's configured skills directory, including references and template. Hosts without skill support can use the Markdown as manual context; this is not native integration.
@@ -163,7 +163,7 @@ Audit mode is read-only. Styling work does not authorize deployment, service res
 
 Plain Agent Skills instructions, with no provider-specific hooks or required plugins. The skill follows host permissions and describes fallbacks for missing capabilities.
 
-**v3.0.0 verification:** `skills@1.10.1` installed equivalent content for **79/79 CLI adapter targets**, across 53 distinct project paths in an isolated sandbox with parent directories pre-created. Each target received ten files; 78 targets were byte-identical, while EVE reserialized equivalent YAML.
+**v3.1.0 verification:** `skills@1.10.1` installed equivalent content for **79/79 CLI adapter targets**, across 53 distinct project paths in an isolated sandbox with parent directories pre-created. Each target received eleven files; 78 targets were byte-identical, while EVE reserialized equivalent YAML.
 
 These are **installer/content checks—not runtime certification of 79 agents**. See [reproduction and evidence](COMPATIBILITY.md) and the [capability guide](skills/tidyglyph/references/agent-compatibility.md).
 

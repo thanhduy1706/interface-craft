@@ -38,5 +38,14 @@ article:not(.old) label:has(input:focus-visible),summary:focus-visible{outline:3
 <script>
 const all=s=>Array.from(document.querySelectorAll(s)),tabs=all('nav:first-of-type button'),states=all('.switch button'),screens=all('section'),box=document.querySelector('article');let index=0,after=1;
 function render(){screens.forEach((s,i)=>s.hidden=i!==index);box.classList.toggle('old',!after);[tabs,states].forEach((group,k)=>group.forEach((b,i)=>{b.setAttribute('aria-pressed',i===(k?after:index));b.onclick=()=>{if(k)after=i;else index=i;render()}}));document.querySelector('#note').textContent=(after?'After — ':'Before — ')+(after?['The route link comes first on narrow screens. The illustration moves beside the text on wide screens.','Compact rows bring the review actions closer together.','The choices and Save stay together, beside the heading when space permits.']:['The illustration pushes the route link down.','Large cards spread three review actions apart.','Each checkbox gets a full card, separating the choices from Save.'])[index]}
-render();screens[0].querySelector('button').onclick=function(){const p=screens[0].lastElementChild;p.hidden=!p.hidden;this.setAttribute('aria-expanded',!p.hidden)};all('.item button').forEach(b=>b.onclick=()=>screens[1].querySelector('output').textContent='Reviewing: '+b.parentElement.firstElementChild.textContent);screens[2].querySelector('button').onclick=()=>screens[2].querySelector('output').textContent='Saved in this preview: '+(all('input:checked').map(i=>i.parentElement.textContent.trim()).join(', ')||'No updates');document.querySelector('#copy').onclick=async function(){const el=document.querySelector('code');try{await navigator.clipboard.writeText(el.textContent);this.textContent='Copied'}catch{getSelection().selectAllChildren(el);this.textContent='Copy selection manually'}}
+render();screens[0].querySelector('button').onclick=function(){const p=screens[0].lastElementChild;p.hidden=!p.hidden;this.setAttribute('aria-expanded',!p.hidden)};all('.item button').forEach(b=>b.onclick=()=>screens[1].querySelector('output').textContent='Reviewing: '+b.parentElement.firstElementChild.textContent);
+const preferences=screens[2], feedback=preferences.querySelector('output');
+const selection=()=>[...preferences.querySelectorAll('input:checked')].map(i=>i.parentElement.textContent.trim()).join(', ')||'No updates';
+let saved=selection(), confirmed=false;
+function showStatus(){
+  feedback.textContent=selection()!==saved?'Unsaved changes':confirmed?'Saved in this preview: '+saved:'';
+}
+preferences.onchange=showStatus;
+preferences.querySelector('button').onclick=()=>{saved=selection();confirmed=true;showStatus()};
+document.querySelector('#copy').onclick=async function(){const el=document.querySelector('code');try{await navigator.clipboard.writeText(el.textContent);this.textContent='Copied'}catch{getSelection().selectAllChildren(el);this.textContent='Copy selection manually'}}
 </script></html>
