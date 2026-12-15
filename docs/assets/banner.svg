@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-labelledby="title desc">
-  <title id="title">TidyGlyph</title>
-  <desc id="desc">Diagnose, repair, verify.</desc>
-  <rect width="1200" height="168" rx="16" fill="#172326"/>
-  <path d="M34 30h34M34 30v34M1166 138h-34M1166 138v-34M435 84h72l-16-16m16 16-16 16M814 84h72l-16-16m16 16-16 16" fill="none" stroke="#ff997e" stroke-width="6"/>
-  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="64" fill="#f6f4ec" text-anchor="middle">
-    <text x="236" y="105">Diagnose</text>
-    <text x="660" y="105">Repair</text>
-    <text x="1020" y="105">Verify</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="TidyGlyph — Diagnose, repair, verify">
+<title>TidyGlyph — Diagnose, repair, verify</title>
+<rect width="1200" height="320" rx="20" fill="#172326"/>
+<g transform="translate(40 68) scale(1.8)"><path fill="#f6f4ec" d="M17 18H83V32H57V61H43V32H17Z"/><path fill="#ff997e" d="M17 40H31V55Q31 70 46 70H55Q69 70 69 56H63V43H83V56Q83 84 55 84H46Q17 84 17 55Z"/></g>
+<g font-family="DejaVu Sans, sans-serif"><text x="252" y="178" fill="#f6f4ec" font-size="94" font-weight="bold" letter-spacing="-5">TidyGlyph</text><text x="260" y="235" font-size="26" fill="#ff997e" letter-spacing="1.5">Diagnose. Repair. Verify.</text></g>
+<g stroke="#324346"><path d="M800 0V320"/><path d="M840 0V320"/><path d="M880 0V320"/><path d="M920 0V320"/><path d="M960 0V320"/><path d="M1000 0V320"/><path d="M1040 0V320"/><path d="M1080 0V320"/><path d="M1120 0V320"/><path d="M1160 0V320"/><path d="M1200 0V320"/><path d="M760 0H1200"/><path d="M760 40H1200"/><path d="M760 80H1200"/><path d="M760 120H1200"/><path d="M760 160H1200"/><path d="M760 200H1200"/><path d="M760 240H1200"/><path d="M760 280H1200"/><path d="M760 320H1200"/></g>
+<g fill="none" stroke="#ff997e" stroke-width="2"><path d="M880 80H1080V240H880Z"/><circle cx="980" cy="160" r="80"/></g>
+<path d="M915 159L962 206L1058 110" stroke="#f6f4ec" stroke-width="23" fill="none"/>
+<g fill="#ff997e"><path d="M873 73h14v14h-14zM1073 73h14v14h-14zM873 233h14v14h-14zM1073 233h14v14h-14z"/></g>
 </svg>

@@ -1,6 +1,6 @@
 # TidyGlyph
 
-![Diagnose, repair, verify.](docs/assets/banner.svg)
+![Diagnose, repair, verify.](skills/tidyglyph/assets/banner.svg)
 
 A skill for coding agents to fix generic AI-generated UI while keeping your brand, content and working interactions.
 

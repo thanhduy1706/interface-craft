@@ -10,6 +10,10 @@ metadata:
 
 # TidyGlyph
 
+![TidyGlyph — Diagnose, repair, verify](assets/banner.svg)
+
+[Skill icon](assets/icon.svg) · These assets identify the skill, not the user’s product. Do not apply them to client interfaces.
+
 ## Overview
 Turn interchangeable AI-generated screens into specific, coherent, useful interfaces. Diagnose before decorating; preserve behavior; prove changes in the rendered product. Formerly `fix-ai-slop`. Original synthesis inspired by Tony Lee's article, not a bundle of its twelve linked packages. See `references/source-and-routing.md` for attribution.
 

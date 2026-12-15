@@ -3,7 +3,9 @@
   "scope": "isolated project copy install; pre-created project skill parent directories",
   "runtime_tested": false,
   "files": {
-    "SKILL.md": "a078a9c6d850b3c13df61e97a712e34b6ffdea560b44f95122183c54f6727656",
+    "SKILL.md": "1aaa2a3a32821ace5bf4d08e22d8c07bec261f99634385caac2174c2052ff23e",
+    "assets/banner.svg": "1d47dca28adb52f95e11766e1a9766a558bc466a2a47dddcabebaba18d66e57f",
+    "assets/icon.svg": "b99cab8a57c0b72494df7a92a907af8fc71aa92f24565f9cadb40ae45f20ee84",
     "references/agent-compatibility.md": "6904a328ae0f83ca069b9ff371a942d3eaeb8500b66bb405792ae176ef75099f",
     "references/audit-rubric.md": "e9ea9ba3504bc75301e2837761ce2baf280052b9c80feed64d5a9a2215bd3667",
     "references/deliberate-design.md": "b1e50f1d0be29f48482d7b517e715b384357e7912431e0818747bbd13468b45b",
